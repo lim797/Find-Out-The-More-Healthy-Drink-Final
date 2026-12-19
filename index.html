@@ -1,0 +1,3532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="artifact-type" content="tool">
+<meta name="design-style" content="sticker">
+<title>Find Out The More Healthy Drink</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  /* 1. Sticker style tokens */
+  --background: #fef7ff;
+  --surface-container-low: #ffffff;
+  --surface-container: #f8eef8;
+  --surface-container-high: #f2e8f2;
+  --on-surface: #2e1a28;
+  --on-surface-variant: #604868;
+  --outline: #907898;
+  --outline-variant: #dcc8e0;
+  --primary: #c2207f;
+  --on-primary: #ffffff;
+  --primary-container: #f080c0;
+  --on-primary-container: #2e1a28;
+  --secondary: #7c52aa;
+  --tertiary: #0096cc;
+  --error: #c53030;
+  --on-error: #ffffff;
+  --data-1: #c2207f;
+  --data-2: #7c52aa;
+  --data-3: #0096cc;
+  --data-4: #d96a00;
+  --data-context: #c8b8d0;
+  --font-headline: 'DM Sans', 'Noto Sans SC', sans-serif;
+  --font-body: 'DM Sans', 'Noto Sans SC', sans-serif;
+  --font-label: 'DM Sans', 'Noto Sans SC', sans-serif;
+  --rounded: 1.25rem;
+  --rounded-lg: 2rem;
+  --rounded-full: 9999px;
+  --shadow-pink: 0 6px 20px rgb(224 64 160 / 0.2);
+  --shadow-pink-deep: 0 12px 28px rgb(224 64 160 / 0.32);
+  --shadow-grape: 0 6px 20px rgb(124 82 170 / 0.18);
+  --shadow-grape-deep: 0 12px 28px rgb(124 82 170 / 0.28);
+  --shadow-sky: 0 6px 20px rgb(0 150 204 / 0.18);
+  --shadow-sky-deep: 0 12px 28px rgb(0 150 204 / 0.28);
+  --shadow-calories: 0 6px 18px rgb(217 106 0 / 0.16);
+  --shadow-positive: 0 6px 20px rgb(21 128 61 / 0.2);
+  --shadow-modal: 0 22px 54px rgb(46 26 40 / 0.28);
+  --overlay-backdrop: rgb(46 26 40 / 0.66);
+  --pop-scale: scale(1.04);
+  --lift: translateY(-5px);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* 2. Shared foundation tokens */
+  --positive: #15803d;
+  --on-positive: #ffffff;
+  --positive-soft: #dcfce7;
+  --positive-border: #86efac;
+  --positive-bar: #16a34a;
+  --warning: #9a3412;
+  --warning-bar: #d96a00;
+  --error-soft: #fee2e2;
+  --error-border: #fca5a5;
+  --error-bar: #e11d48;
+  --focus: #c2207f;
+
+  /* Metric zone tokens */
+  --calories-surface: #fff4e8;
+  --calories-border: #f3b574;
+  --calories-badge: #ffdcb5;
+  --calories-icon-bg: #d96a00;
+  --sugar-surface: #fdecf6;
+  --sugar-border: #ec8ec6;
+  --sugar-badge: #f7c3e2;
+  --sugar-icon-bg: #c2207f;
+  --protein-surface: #f3ecfc;
+  --protein-border: #c2a4e8;
+  --protein-badge: #e2d1fa;
+  --protein-icon-bg: #7c52aa;
+
+  /* Type scale */
+  --display-size: clamp(1.75rem, 1.4rem + 1.1vw, 2.3rem);
+  --headline-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.5rem);
+  --subhead-size: clamp(1rem, 0.95rem + 0.2vw, 1.15rem);
+  --body-size: clamp(0.95rem, 0.92rem + 0.12vw, 1.05rem);
+  --label-size: 0.8rem;
+  --chip-size: 0.76rem;
+
+  /* Spacing scale */
+  --space-2xs: 0.125rem;
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.25rem;
+  --space-2xl: 3.5rem;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  /* 3. Drink illustration & pictorial cue tokens */
+  --stage-mint: #e6fbf1;
+  --stage-sky: #e4f5fe;
+  --stage-peach: #fff1e4;
+  --stage-lemon: #fff8d6;
+  --drink-ink: #2e1a28;
+  --drink-white: #ffffff;
+  --drink-cream: #fff9f0;
+  --drink-gold: #f5b700;
+  --drink-gold-soft: #fff2b2;
+  --drink-lemon: #ffd13b;
+  --drink-lime: #5cc94c;
+  --drink-mint: #1ea866;
+  --yakult-light-blue: #1c7ed6;
+  --yakult-light-pale: #e7f5ff;
+  --yakult-red: #d92626;
+  --yakult-milk: #fff3e0;
+  --lactel-berry-lid: #9b2c6d;
+  --lactel-berry-band: #d63384;
+  --lactel-berry-soft: #fde8f3;
+  --lactel-blueberry: #3b4cca;
+  --lactel-raspberry: #e0245e;
+  --lactel-natural-blue: #1a8cd8;
+  --lactel-natural-soft: #e4f4fd;
+  --pokka-green: #1d9a4a;
+  --pokka-green-dark: #116930;
+  --pokka-mint: #dff7e7;
+  --pokka-tea-gold: #d4b94c;
+  --yeos-green: #7ab83a;
+  --yeos-green-dark: #3f6f18;
+  --yeos-amber: #eab308;
+  --yeos-cream: #fdf6d8;
+  --coconut-shell: #38a169;
+  --coconut-shell-dark: #257a4c;
+  --coconut-water: #dcf4f9;
+  --karta-teal: #0ca678;
+  --karta-mint: #e6fcf5;
+  --vsoy-purple: #6b3fa0;
+  --vsoy-purple-light: #e5d8f6;
+  --vsoy-tan: #f4e4c1;
+  --vsoy-grain: #d99b26;
+  --vsoy-green: #1b8a4b;
+  --vsoy-green-soft: #dff7e8;
+  --farmfresh-sky: #4db8eb;
+  --farmfresh-grass: #4caf50;
+  --farmfresh-red: #d62828;
+  --oatside-beige: #eddcc4;
+  --oatside-brown: #4a2c1d;
+  --oatside-tan: #c89d70;
+}
+
+/* Base reset */
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+  overflow-x: clip;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--background);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+header { position: static !important; }
+button, input, select, textarea {
+  font-family: inherit;
+}
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+html.is-zh .top-brand-name,
+html.is-zh .round-pill,
+html.is-zh .category-pill,
+html.is-zh .learn-goal-pill,
+html.is-zh .metric-goal-pill,
+html.is-zh .admin-input-label,
+html.is-zh .admin-table th {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.app-canvas {
+  min-height: 100dvh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: var(--space-md) var(--space-md) var(--space-xl);
+  gap: var(--space-lg);
+  background-color: var(--background);
+  background-image:
+    radial-gradient(circle at 8% 12%, var(--surface-container) 0, var(--surface-container) 68px, transparent 69px),
+    radial-gradient(circle at 92% 18%, var(--stage-sky) 0, var(--stage-sky) 84px, transparent 85px),
+    radial-gradient(circle at 86% 86%, var(--stage-lemon) 0, var(--stage-lemon) 92px, transparent 93px);
+}
+.game-shell {
+  width: 100%;
+  max-width: 820px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  container-type: inline-size;
+}
+.game-shell * { min-width: 0; }
+
+/* Compact Top Bar with Home + ENG | 中文 Toggle */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  min-height: 48px;
+}
+.top-left-area {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+.brand-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  background-color: var(--surface-container-low);
+  border-radius: var(--rounded-full);
+  padding: var(--space-xs) var(--space-md);
+  box-shadow: var(--shadow-sky);
+  min-height: 44px;
+}
+.brand-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: var(--rounded-full);
+  background-color: var(--primary);
+  flex-shrink: 0;
+}
+.top-brand-name {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--on-surface);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.home-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  background-color: var(--surface-container-low);
+  color: var(--on-surface);
+  border: 2px solid var(--outline-variant);
+  border-radius: var(--rounded-full);
+  padding: var(--space-xs) var(--space-md);
+  min-height: 44px;
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: var(--shadow-grape);
+  transition:
+    transform var(--dur-short) var(--ease-bounce),
+    box-shadow var(--dur-short) var(--ease-out),
+    background-color var(--dur-micro) var(--ease-out);
+}
+.home-nav-btn:hover {
+  transform: var(--pop-scale);
+  box-shadow: var(--shadow-grape-deep);
+}
+.home-nav-btn:active {
+  transform: scale(0.97);
+}
+.home-nav-btn[hidden] {
+  display: none;
+}
+
+/* Segmented Bilingual Toggle [ENG | 中文] */
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--surface-container-high);
+  border-radius: var(--rounded-full);
+  padding: var(--space-xs);
+  gap: var(--space-xs);
+  box-shadow: var(--shadow-pink);
+  flex-shrink: 0;
+}
+.lang-btn {
+  appearance: none;
+  border: none;
+  border-radius: var(--rounded-full);
+  background-color: transparent;
+  color: var(--on-surface-variant);
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 800;
+  padding: var(--space-xs) var(--space-md);
+  min-height: 36px;
+  min-width: 54px;
+  cursor: pointer;
+  transition:
+    background-color var(--dur-short) var(--ease-in-out),
+    color var(--dur-short) var(--ease-in-out),
+    transform var(--dur-short) var(--ease-bounce);
+}
+.lang-btn:hover {
+  transform: var(--pop-scale);
+}
+.lang-btn.is-active {
+  background-color: var(--primary);
+  color: var(--on-primary);
+  box-shadow: var(--shadow-pink);
+}
+
+/* Screens */
+.screen {
+  display: none;
+  flex-direction: column;
+  gap: var(--space-md);
+  animation: screenPopIn var(--dur-long) var(--ease-bounce);
+}
+.screen.is-active { display: flex; }
+@keyframes screenPopIn {
+  from { opacity: 0; transform: translateY(8px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Buttons */
+.btn {
+  appearance: none;
+  border: none;
+  border-radius: var(--rounded-full);
+  font-family: var(--font-label);
+  font-weight: 800;
+  font-size: var(--body-size);
+  padding: var(--space-sm) var(--space-lg);
+  min-height: 48px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  text-align: center;
+  transition:
+    transform var(--dur-short) var(--ease-bounce),
+    box-shadow var(--dur-short) var(--ease-out),
+    background-color var(--dur-micro) var(--ease-out);
+}
+.btn:hover:not(:disabled) { transform: var(--pop-scale); }
+.btn:active:not(:disabled) { transform: scale(0.97); }
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--on-primary);
+  box-shadow: var(--shadow-pink);
+}
+.btn-primary:hover:not(:disabled) { box-shadow: var(--shadow-pink-deep); }
+.btn-secondary {
+  background-color: var(--secondary);
+  color: var(--on-primary);
+  box-shadow: var(--shadow-grape);
+}
+.btn-secondary:hover:not(:disabled) { box-shadow: var(--shadow-grape-deep); }
+.btn-outline {
+  background-color: var(--surface-container-low);
+  color: var(--on-surface);
+  border: 2px solid var(--outline);
+  box-shadow: var(--shadow-grape);
+}
+.btn-jumbo {
+  min-height: 56px;
+  font-size: var(--subhead-size);
+  font-weight: 900;
+  padding: var(--space-sm) var(--space-xl);
+}
+.btn-sm {
+  font-size: var(--label-size);
+  padding: var(--space-xs) var(--space-md);
+  min-height: 44px;
+}
+
+/* SCREEN 1: Start Screen (Clean, High-Focus) */
+.hero-card {
+  background-color: var(--surface-container-low);
+  border-radius: var(--rounded-lg);
+  box-shadow: var(--shadow-pink);
+  padding: var(--space-xl);
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: var(--space-lg);
+  align-items: center;
+}
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+.display-title {
+  font-family: var(--font-headline);
+  font-weight: 900;
+  font-size: var(--display-size);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin: 0;
+  color: var(--on-surface);
+}
+.display-title em {
+  font-style: normal;
+  color: var(--primary);
+}
+.hero-subtitle {
+  margin: 0;
+  color: var(--on-surface-variant);
+  max-width: 36ch;
+  font-size: var(--subhead-size);
+  font-weight: 600;
+  line-height: 1.45;
+}
+.start-cta-row {
+  display: flex;
+  width: 100%;
+  padding-top: var(--space-xs);
+}
+.start-cta-row .btn {
+  width: 100%;
+}
+.hero-visual-stage {
+  background-color: var(--stage-sky);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg) var(--space-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  box-shadow: var(--shadow-sky);
+}
+
+/* SCREEN 1.5: Learn First Mini-Classroom */
+.learn-card {
+  background-color: var(--surface-container-low);
+  border-radius: var(--rounded-lg);
+  box-shadow: var(--shadow-sky);
+  padding: var(--space-lg) var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+.learn-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  text-align: left;
+}
+.learn-title {
+  margin: 0;
+  font-family: var(--font-headline);
+  font-weight: 900;
+  font-size: var(--display-size);
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--on-surface);
+}
+.learn-title em {
+  font-style: normal;
+  color: var(--primary);
+}
+.learn-sub {
+  margin: 0;
+  color: var(--on-surface-variant);
+  font-size: var(--subhead-size);
+  font-weight: 600;
+}
+.learn-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+.concept-card {
+  border-radius: var(--rounded);
+  padding: var(--space-lg) var(--space-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-sm);
+  border: 2px solid transparent;
+}
+.concept-card.is-sugar {
+  background-color: var(--sugar-surface);
+  border-color: var(--sugar-border);
+  box-shadow: var(--shadow-pink);
+}
+.concept-card.is-protein {
+  background-color: var(--protein-surface);
+  border-color: var(--protein-border);
+  box-shadow: var(--shadow-grape);
+}
+.concept-card.is-calories {
+  background-color: var(--calories-surface);
+  border-color: var(--calories-border);
+  box-shadow: var(--shadow-calories);
+}
+.concept-icon-circle {
+  width: 68px;
+  height: 68px;
+  border-radius: var(--rounded-full);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--on-primary);
+  flex-shrink: 0;
+}
+.concept-card.is-sugar .concept-icon-circle {
+  background-color: var(--sugar-icon-bg);
+}
+.concept-card.is-protein .concept-icon-circle {
+  background-color: var(--protein-icon-bg);
+}
+.concept-card.is-calories .concept-icon-circle {
+  background-color: var(--calories-icon-bg);
+}
+.concept-title {
+  margin: 0;
+  font-family: var(--font-headline);
+  font-size: var(--headline-size);
+  font-weight: 900;
+  color: var(--on-surface);
+}
+.concept-desc {
+  margin: 0;
+  font-size: var(--body-size);
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--on-surface);
+  max-width: 24ch;
+}
+.learn-goal-pill {
+  margin-top: auto;
+  border-radius: var(--rounded-full);
+  font-family: var(--font-label);
+  font-size: var(--chip-size);
+  font-weight: 800;
+  padding: var(--space-xs) var(--space-md);
+  color: var(--on-surface);
+}
+.concept-card.is-sugar .learn-goal-pill { background-color: var(--sugar-badge); }
+.concept-card.is-protein .learn-goal-pill { background-color: var(--protein-badge); }
+.concept-card.is-calories .learn-goal-pill { background-color: var(--calories-badge); }
+.learn-cta-wrap {
+  display: flex;
+  justify-content: center;
+}
+.learn-cta-wrap .btn {
+  width: 100%;
+  max-width: 400px;
+}
+
+/* SCREEN 2: Quiz Screen */
+.quiz-hud {
+  background-color: var(--surface-container-low);
+  border-radius: var(--rounded-full);
+  box-shadow: var(--shadow-sky);
+  padding: var(--space-xs) var(--space-md);
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-md);
+}
+.hud-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+.round-pill {
+  background-color: var(--surface-container);
+  color: var(--on-surface);
+  border-radius: var(--rounded-full);
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 800;
+  padding: var(--space-xs) var(--space-md);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.category-pill {
+  background-color: var(--primary-container);
+  color: var(--on-primary-container);
+  border-radius: var(--rounded-full);
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 800;
+  padding: var(--space-xs) var(--space-md);
+  white-space: nowrap;
+}
+.progress-track {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--space-xs);
+  align-items: center;
+}
+.progress-seg {
+  height: 30px;
+  border-radius: var(--rounded-full);
+  background-color: var(--outline-variant);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--on-surface-variant);
+  transition:
+    background-color var(--dur-short) var(--ease-out),
+    transform var(--dur-short) var(--ease-bounce),
+    color var(--dur-short) var(--ease-out);
+}
+.progress-seg svg { width: 17px; height: 17px; display: block; }
+.progress-seg.is-current {
+  background-color: var(--tertiary);
+  color: var(--on-primary);
+  transform: scale(1.08);
+  box-shadow: var(--shadow-sky);
+}
+.progress-seg.is-correct {
+  background-color: var(--positive-bar);
+  color: var(--on-positive);
+}
+.progress-seg.is-wrong {
+  background-color: var(--error-bar);
+  color: var(--on-error);
+}
+.score-pill {
+  background-color: var(--secondary);
+  color: var(--on-primary);
+  border-radius: var(--rounded-full);
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 800;
+  padding: var(--space-xs) var(--space-md);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+.question-banner {
+  background-color: var(--surface-container-low);
+  border-radius: var(--rounded);
+  box-shadow: var(--shadow-pink);
+  padding: var(--space-md) var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+.question-heading {
+  font-family: var(--font-headline);
+  font-size: clamp(1.3rem, 1.1rem + 0.6vw, 1.65rem);
+  font-weight: 900;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: var(--on-surface);
+}
+
+/* Dedicated Drink Picture Slot Containers */
+.drink-pic-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+.drink-pic-slot svg,
+.drink-pic-slot img.drink-slot-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* Beverage Choice Cards */
+.choices-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+.choice-card {
+  appearance: none;
+  border: 4px solid transparent;
+  background-color: var(--surface-container-low);
+  color: var(--on-surface);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-md);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-sm);
+  font-family: var(--font-body);
+  position: relative;
+  min-height: 270px;
+  transition:
+    transform var(--dur-short) var(--ease-bounce),
+    box-shadow var(--dur-short) var(--ease-out),
+    border-color var(--dur-micro) var(--ease-out),
+    background-color var(--dur-micro) var(--ease-out);
+}
+.choice-card:first-child { box-shadow: var(--shadow-pink); }
+.choice-card:last-child { box-shadow: var(--shadow-sky); }
+.choice-card:hover { transform: var(--lift); }
+.choice-card:first-child:hover { box-shadow: var(--shadow-pink-deep); }
+.choice-card:last-child:hover { box-shadow: var(--shadow-sky-deep); }
+.choice-card.is-selected {
+  border-color: var(--primary);
+  background-color: var(--surface-container);
+  transform: var(--lift);
+  box-shadow: var(--shadow-pink-deep);
+}
+.choice-top-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+}
+.choice-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--rounded-full);
+  background-color: var(--surface-container-high);
+  color: var(--on-surface);
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 800;
+  padding: var(--space-xs) var(--space-md);
+}
+.choice-card.is-selected .choice-badge {
+  background-color: var(--primary);
+  color: var(--on-primary);
+}
+.choice-picked-chip {
+  display: none;
+  align-items: center;
+  gap: var(--space-2xs);
+  border-radius: var(--rounded-full);
+  background-color: var(--positive);
+  color: var(--on-positive);
+  font-family: var(--font-label);
+  font-size: var(--chip-size);
+  font-weight: 800;
+  padding: var(--space-xs) var(--space-sm);
+}
+.choice-card.is-selected .choice-picked-chip { display: inline-flex; }
+.choice-art-stage {
+  width: 100%;
+  min-height: 176px;
+  border-radius: var(--rounded);
+  background-color: var(--stage-sky);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-sm);
+  transition: transform var(--dur-short) var(--ease-bounce);
+}
+.choice-card:first-child .choice-art-stage { background-color: var(--stage-mint); }
+.choice-card:last-child .choice-art-stage { background-color: var(--stage-peach); }
+.choice-card:hover .choice-art-stage { transform: scale(1.03); }
+.choice-art-stage .drink-pic-slot {
+  width: 160px;
+  height: 160px;
+}
+.choice-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+  width: 100%;
+}
+.choice-title {
+  font-family: var(--font-headline);
+  font-size: var(--subhead-size);
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--on-surface);
+}
+.choice-sub {
+  font-size: var(--label-size);
+  font-weight: 700;
+  color: var(--secondary);
+  background-color: var(--surface-container-high);
+  border-radius: var(--rounded-full);
+  padding: var(--space-2xs) var(--space-md);
+}
+.quiz-submit-wrap {
+  display: flex;
+  justify-content: center;
+}
+.quiz-submit-wrap .btn {
+  width: 100%;
+  max-width: 400px;
+  min-height: 54px;
+  font-size: var(--subhead-size);
+  font-weight: 900;
+}
+
+/* SIMPLIFIED ONE-SCREEN POP-UP FEEDBACK MODAL */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: var(--overlay-backdrop);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  z-index: 40;
+}
+.modal-backdrop.is-open {
+  display: flex;
+  animation: modalFadeIn var(--dur-short) var(--ease-out);
+}
+@keyframes modalFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.feedback-modal {
+  width: 100%;
+  max-width: 780px;
+  max-height: 94dvh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  background-color: var(--surface-container-low);
+  border-radius: var(--rounded-lg);
+  box-shadow: var(--shadow-modal);
+  padding: var(--space-md) var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  animation: modalPopUp var(--dur-long) var(--ease-bounce);
+}
+@keyframes modalPopUp {
+  from { opacity: 0; transform: translateY(16px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.verdict-pill {
+  border-radius: var(--rounded-full);
+  padding: var(--space-xs) var(--space-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  font-family: var(--font-headline);
+  font-weight: 900;
+  font-size: var(--headline-size);
+  flex-shrink: 0;
+}
+.verdict-left {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+.verdict-pill.is-correct {
+  background-color: var(--positive);
+  color: var(--on-positive);
+}
+.verdict-pill.is-wrong {
+  background-color: var(--warning-bar);
+  color: var(--on-primary);
+}
+.verdict-star-burst {
+  background-color: var(--surface-container-low);
+  color: var(--on-surface);
+  border-radius: var(--rounded-full);
+  font-family: var(--font-label);
+  font-size: var(--body-size);
+  font-weight: 900;
+  padding: var(--space-xs) var(--space-md);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  white-space: nowrap;
+}
+
+/* Clean 2-Drink Face-Off Stage */
+.pictorial-faceoff-stage {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+  align-items: stretch;
+  flex-shrink: 0;
+}
+.faceoff-card {
+  border-radius: var(--rounded);
+  padding: var(--space-sm) var(--space-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+  text-align: center;
+  background-color: var(--surface-container);
+  border: 3px solid transparent;
+}
+.faceoff-card.is-winner {
+  background-color: var(--positive-soft);
+  border-color: var(--positive-bar);
+  box-shadow: var(--shadow-positive);
+}
+.faceoff-card.is-other {
+  background-color: var(--surface-container);
+  border-color: var(--outline-variant);
+}
+.faceoff-status-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+  min-height: 26px;
+}
+.faceoff-crown-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2xs);
+  border-radius: var(--rounded-full);
+  padding: var(--space-2xs) var(--space-sm);
+  font-family: var(--font-label);
+  font-size: var(--chip-size);
+  font-weight: 800;
+}
+.faceoff-crown-badge.is-win {
+  background-color: var(--positive);
+  color: var(--on-positive);
+}
+.faceoff-picked-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2xs);
+  border-radius: var(--rounded-full);
+  background-color: var(--secondary);
+  color: var(--on-primary);
+  font-family: var(--font-label);
+  font-size: var(--chip-size);
+  font-weight: 800;
+  padding: var(--space-2xs) var(--space-sm);
+  margin-left: auto;
+}
+.faceoff-svg-wrap {
+  width: 88px;
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.faceoff-svg-wrap .drink-pic-slot {
+  width: 84px;
+  height: 84px;
+}
+.faceoff-card.is-other .faceoff-svg-wrap .drink-pic-slot {
+  opacity: 0.85;
+  transform: scale(0.92);
+}
+.faceoff-drink-name {
+  font-family: var(--font-headline);
+  font-size: var(--body-size);
+  font-weight: 800;
+  color: var(--on-surface);
+  line-height: 1.25;
+}
+
+/* 3 Compact Metric Zones */
+.metrics-split-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-sm);
+  flex-shrink: 0;
+}
+.metric-zone {
+  border-radius: var(--rounded);
+  padding: var(--space-sm) var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  border: 2px solid transparent;
+}
+.metric-zone.is-sugar {
+  background-color: var(--sugar-surface);
+  border-color: var(--sugar-border);
+}
+.metric-zone.is-protein {
+  background-color: var(--protein-surface);
+  border-color: var(--protein-border);
+}
+.metric-zone.is-calories {
+  background-color: var(--calories-surface);
+  border-color: var(--calories-border);
+}
+/* Simplified / dimmed state when both drinks are 0 */
+.metric-zone.is-dimmed {
+  opacity: 0.58;
+  background-color: var(--surface-container);
+  border-color: var(--outline-variant);
+}
+.metric-zone-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+}
+.metric-zone-title-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+.metric-icon-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--rounded-full);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--on-primary);
+}
+.metric-zone.is-sugar .metric-icon-badge { background-color: var(--sugar-icon-bg); }
+.metric-zone.is-protein .metric-icon-badge { background-color: var(--protein-icon-bg); }
+.metric-zone.is-calories .metric-icon-badge { background-color: var(--calories-icon-bg); }
+.metric-zone.is-dimmed .metric-icon-badge { background-color: var(--outline); }
+.metric-zone-title {
+  font-family: var(--font-headline);
+  font-size: var(--body-size);
+  font-weight: 800;
+  color: var(--on-surface);
+}
+.metric-goal-pill {
+  border-radius: var(--rounded-full);
+  font-family: var(--font-label);
+  font-size: var(--chip-size);
+  font-weight: 800;
+  padding: var(--space-2xs) var(--space-sm);
+  color: var(--on-surface);
+  white-space: nowrap;
+}
+.metric-zone.is-sugar .metric-goal-pill { background-color: var(--sugar-badge); }
+.metric-zone.is-protein .metric-goal-pill { background-color: var(--protein-badge); }
+.metric-zone.is-calories .metric-goal-pill { background-color: var(--calories-badge); }
+.metric-bars-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+.bar-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+  background-color: var(--surface-container-low);
+  border-radius: var(--rounded);
+  padding: var(--space-xs) var(--space-sm);
+}
+.bar-row.is-winner-row {
+  outline: 2px solid var(--positive-bar);
+}
+.bar-label-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+}
+.bar-drink-identity {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-width: 0;
+}
+.bar-mini-svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.bar-mini-svg .drink-pic-slot {
+  width: 24px;
+  height: 24px;
+}
+.bar-val {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  font-size: var(--label-size);
+  font-weight: 800;
+  color: var(--on-surface);
+}
+.lollipop-track {
+  width: 100%;
+  height: 10px;
+  border-radius: var(--rounded-full);
+  background-color: var(--surface-container-high);
+  overflow: hidden;
+}
+.lollipop-fill {
+  height: 100%;
+  border-radius: var(--rounded-full);
+  min-width: 8px;
+  transition: width var(--dur-long) var(--ease-out);
+}
+.lollipop-fill.is-zero { min-width: 0; width: 0%; }
+.lollipop-fill.is-healthy { background-color: var(--positive-bar); }
+.lollipop-fill.is-moderate { background-color: var(--warning-bar); }
+.lollipop-fill.is-high { background-color: var(--error-bar); }
+.lollipop-fill.is-neutral { background-color: var(--secondary); }
+.metric-zero-note {
+  background-color: var(--surface-container-low);
+  border-radius: var(--rounded);
+  padding: var(--space-sm);
+  text-align: center;
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 700;
+  color: var(--on-surface-variant);
+}
+.modal-next-btn {
+  width: 100%;
+  min-height: 54px;
+  font-size: var(--subhead-size);
+  font-weight: 900;
+  flex-shrink: 0;
+}
+
+/* SCREEN 3: Summary Page */
+.summary-hero-card {
+  background-color: var(--surface-container-low);
+  border-radius: var(--rounded-lg);
+  box-shadow: var(--shadow-pink);
+  padding: var(--space-lg) var(--space-xl);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-lg);
+}
+.summary-title {
+  font-family: var(--font-headline);
+  font-weight: 900;
+  font-size: var(--display-size);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+.summary-title em { font-style: normal; color: var(--primary); }
+.summary-rank {
+  margin: var(--space-xs) 0 0;
+  font-family: var(--font-label);
+  font-size: var(--subhead-size);
+  font-weight: 800;
+  color: var(--secondary);
+}
+.score-summary-card {
+  background-color: var(--surface-container-low);
+  border-radius: var(--rounded-lg);
+  box-shadow: var(--shadow-sky);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+.summary-stars-shelf {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  padding: var(--space-sm);
+  background-color: var(--surface-container);
+  border-radius: var(--rounded);
+}
+.shelf-star {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--rounded-full);
+  background-color: var(--surface-container-low);
+  color: var(--outline-variant);
+  box-shadow: var(--shadow-grape);
+}
+.shelf-star svg { width: 26px; height: 26px; }
+.shelf-star.is-earned {
+  background-color: var(--drink-gold-soft);
+  color: var(--drink-gold);
+  box-shadow: var(--shadow-calories);
+}
+.score-metrics-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+.big-score {
+  font-family: var(--font-headline);
+  font-weight: 800;
+  font-size: clamp(1.5rem, 1.25rem + 0.9vw, 2rem);
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+  color: var(--on-surface);
+}
+.accuracy-badge {
+  background-color: var(--secondary);
+  color: var(--on-primary);
+  border-radius: var(--rounded-full);
+  font-family: var(--font-label);
+  font-size: var(--body-size);
+  font-weight: 800;
+  padding: var(--space-xs) var(--space-md);
+  font-variant-numeric: tabular-nums;
+}
+.accuracy-bar-track {
+  width: 100%;
+  height: 16px;
+  border-radius: var(--rounded-full);
+  background-color: var(--surface-container-high);
+  overflow: hidden;
+}
+.accuracy-bar-fill {
+  height: 100%;
+  border-radius: var(--rounded-full);
+  background-color: var(--tertiary);
+  transition: width var(--dur-long) var(--ease-out);
+}
+.breakdown-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-sm);
+}
+.breakdown-item {
+  border-radius: var(--rounded);
+  padding: var(--space-sm) var(--space-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+.breakdown-item.is-hit { background-color: var(--positive-soft); color: var(--on-surface); }
+.breakdown-item.is-miss { background-color: var(--error-soft); color: var(--on-surface); }
+.breakdown-left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+.breakdown-mini-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--rounded-full);
+  background-color: var(--surface-container-low);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: var(--space-2xs);
+}
+.breakdown-mini-pic .drink-pic-slot {
+  width: 32px;
+  height: 32px;
+}
+.breakdown-text-col {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.breakdown-q {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 800;
+}
+.breakdown-drink {
+  font-size: var(--chip-size);
+  font-weight: 600;
+  color: var(--on-surface-variant);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.breakdown-status {
+  border-radius: var(--rounded-full);
+  font-family: var(--font-label);
+  font-size: var(--chip-size);
+  font-weight: 800;
+  padding: var(--space-xs) var(--space-sm);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2xs);
+  white-space: nowrap;
+}
+.breakdown-item.is-hit .breakdown-status { background-color: var(--positive); color: var(--on-positive); }
+.breakdown-item.is-miss .breakdown-status { background-color: var(--warning-bar); color: var(--on-primary); }
+.summary-actions {
+  display: flex;
+  justify-content: center;
+}
+.summary-actions .btn {
+  width: 100%;
+  max-width: 360px;
+}
+
+/* Footer Note below the game */
+.game-footer-note {
+  width: 100%;
+  max-width: 820px;
+  background-color: var(--surface-container-low);
+  border: 2px solid var(--outline-variant);
+  border-radius: var(--rounded);
+  padding: var(--space-sm) var(--space-md);
+  color: var(--on-surface-variant);
+  font-size: var(--label-size);
+  line-height: 1.5;
+  text-align: center;
+}
+.game-footer-note p {
+  margin: 0 auto;
+  max-width: 72ch;
+}
+
+/* Teacher / Admin PIN-Locked Database Modal (Alt+Shift+A or ?admin=1) */
+.admin-modal {
+  width: 100%;
+  max-width: 920px;
+  max-height: 90dvh;
+  background-color: var(--surface-container-low);
+  border-radius: var(--rounded-lg);
+  box-shadow: var(--shadow-modal);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+.admin-title {
+  margin: 0;
+  font-family: var(--font-headline);
+  font-size: var(--headline-size);
+  font-weight: 800;
+}
+.admin-lock-panel {
+  background-color: var(--surface-container);
+  border-radius: var(--rounded);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+.admin-lock-desc {
+  margin: 0;
+  color: var(--on-surface-variant);
+  font-size: var(--body-size);
+  font-weight: 500;
+}
+.admin-pin-row {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+.admin-config-row {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  background-color: var(--surface-container);
+  border-radius: var(--rounded);
+  padding: var(--space-md);
+}
+.admin-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  flex: 1 1 220px;
+  min-width: 0;
+}
+.admin-input-label {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--on-surface-variant);
+}
+.admin-url-input {
+  width: 100%;
+  min-height: 44px;
+  padding: var(--space-xs) var(--space-md);
+  background-color: var(--surface-container-low);
+  color: var(--on-surface);
+  border: 2px solid var(--outline);
+  border-radius: var(--rounded-full);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+}
+.admin-url-input:focus { border-color: var(--primary); }
+.admin-feedback-msg {
+  margin: 0;
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 700;
+  color: var(--on-surface-variant);
+  min-height: 1.25em;
+}
+.admin-feedback-msg.is-error { color: var(--error); }
+.admin-feedback-msg.is-ok { color: var(--positive); }
+.admin-unlocked-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+.admin-unlocked-panel[hidden],
+.admin-lock-panel[hidden] { display: none; }
+.admin-table-wrap {
+  overflow: auto;
+  border-radius: var(--rounded);
+  background-color: var(--surface-container);
+  flex: 1 1 auto;
+  min-height: 160px;
+}
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--label-size);
+  text-align: left;
+}
+.admin-table th {
+  background-color: var(--surface-container-high);
+  font-family: var(--font-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: var(--space-sm) var(--space-md);
+  white-space: nowrap;
+}
+.admin-table td {
+  padding: var(--space-sm) var(--space-md);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.admin-table tbody tr:nth-child(even) { background-color: var(--surface-container-low); }
+.admin-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+.admin-status-note {
+  margin: 0;
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 700;
+  color: var(--on-surface-variant);
+}
+
+/* Container queries */
+@container (max-width: 620px) {
+  .hero-card {
+    grid-template-columns: minmax(0, 1fr);
+    padding: var(--space-lg);
+  }
+  .learn-card {
+    padding: var(--space-md);
+  }
+  .learn-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .quiz-hud {
+    grid-template-columns: minmax(0, 1fr) auto;
+    border-radius: var(--rounded);
+    gap: var(--space-xs) var(--space-sm);
+  }
+  .progress-track { grid-column: 1 / -1; order: 3; }
+  .choices-grid { gap: var(--space-sm); }
+  .choice-card {
+    padding: var(--space-sm);
+    gap: var(--space-xs);
+    min-height: 225px;
+  }
+  .choice-art-stage {
+    min-height: 132px;
+    padding: var(--space-xs);
+  }
+  .choice-art-stage .drink-pic-slot { width: 116px; height: 116px; }
+  .breakdown-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .app-canvas { padding: var(--space-sm) var(--space-sm) var(--space-xl); }
+  .summary-hero-card { padding: var(--space-md); }
+  #feedback-modal-backdrop {
+    padding: 0;
+    align-items: stretch;
+    justify-content: stretch;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    background-color: var(--surface-container-low);
+  }
+  #feedback-modal-backdrop .feedback-modal {
+    width: 100%;
+    max-width: 100%;
+    height: 100dvh;
+    max-height: 100dvh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    border-radius: 0;
+    box-shadow: none;
+    padding: var(--space-md) var(--space-md) var(--space-lg);
+    gap: var(--space-sm);
+  }
+  .metrics-split-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-xs);
+  }
+  .modal-next-btn {
+    margin-top: auto;
+    position: sticky;
+    bottom: 0;
+    min-height: 52px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+<body>
+<main class="app-canvas">
+<div class="game-shell" role="region" aria-label="Find Out The More Healthy Drink">
+
+  <!-- Clean Top Bar: Brand or Home on Left, ENG | 中文 Toggle on Right -->
+  <div class="top-bar">
+    <div class="top-left-area">
+      <div class="brand-chip" id="top-brand-chip">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="top-brand-name" id="top-brand-text">Healthy Drink Quiz</span>
+      </div>
+      <button type="button" class="home-nav-btn" id="home-nav-btn" hidden onclick="goHome()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg>
+        <span id="home-btn-label">Home</span>
+      </button>
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Language switch">
+      <button type="button" class="lang-btn is-active" id="lang-btn-en" aria-pressed="true" onclick="setLanguage('en')">ENG</button>
+      <button type="button" class="lang-btn" id="lang-btn-zh" aria-pressed="false" onclick="setLanguage('zh')">中文</button>
+    </div>
+  </div>
+
+  <!-- SCREEN 1: Start Screen -->
+  <section class="screen is-active" id="screen-start" aria-labelledby="start-heading">
+    <div class="hero-card">
+      <div class="hero-copy">
+        <h1 class="display-title" id="start-heading">Find Out The More <em>Healthy</em> Drink</h1>
+        <p class="hero-subtitle" id="start-subtitle">Look at 2 drinks. Pick the better one and win stars!</p>
+        <div class="start-cta-row">
+          <button type="button" class="btn btn-primary btn-jumbo" id="start-learn-btn" onclick="openLearnScreen()">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+            <span id="start-btn-text">Start!</span>
+          </button>
+        </div>
+      </div>
+      <div class="hero-visual-stage" aria-hidden="true">
+        <svg width="220" height="175" viewBox="0 0 240 190" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="44" cy="34" r="13" fill="var(--primary-container)" />
+          <circle cx="196" cy="30" r="10" fill="var(--drink-lemon)" />
+          <circle cx="206" cy="148" r="11" fill="var(--drink-lime)" />
+          <polygon points="120,10 123.5,18 132,19 125.5,24.5 127,33 120,28.5 113,33 114.5,24.5 108,19 116.5,18" fill="var(--drink-gold)" stroke="var(--drink-ink)" stroke-width="1.8" stroke-linejoin="round" />
+          <rect x="20" y="162" width="200" height="10" rx="5" fill="var(--outline-variant)" />
+          <g transform="translate(24,46)">
+            <path d="M 14 14 L 44 14 L 46 23 L 12 23 Z" fill="var(--yakult-light-blue)" stroke="var(--drink-ink)" stroke-width="2.8" />
+            <path d="M 16 23 L 42 23 C 42 33 49 36 49 48 L 49 102 C 49 108 44 112 29 112 C 14 112 9 108 9 102 L 9 48 C 9 36 16 33 16 23 Z" fill="var(--yakult-light-pale)" stroke="var(--drink-ink)" stroke-width="3.2" />
+            <rect x="9" y="54" width="40" height="26" fill="var(--yakult-light-blue)" stroke="var(--drink-ink)" stroke-width="2.5" />
+            <rect x="17" y="64" width="24" height="5" rx="2.5" fill="var(--drink-white)" />
+            <circle cx="22" cy="40" r="2.2" fill="var(--drink-ink)" />
+            <circle cx="36" cy="40" r="2.2" fill="var(--drink-ink)" />
+            <path d="M 25 45 Q 29 49 33 45" fill="none" stroke="var(--drink-ink)" stroke-width="2" stroke-linecap="round" />
+          </g>
+          <g transform="translate(90,34)">
+            <rect x="22" y="12" width="24" height="10" rx="3" fill="var(--drink-white)" stroke="var(--drink-ink)" stroke-width="2.8" />
+            <path d="M 24 22 L 44 22 L 54 44 L 54 114 C 54 120 49 124 34 124 C 19 124 14 120 14 114 L 14 44 Z" fill="var(--pokka-tea-gold)" stroke="var(--drink-ink)" stroke-width="3.4" stroke-linejoin="round" />
+            <rect x="14" y="58" width="40" height="36" fill="var(--pokka-green)" stroke="var(--drink-ink)" stroke-width="2.6" />
+            <rect x="20" y="65" width="28" height="8" rx="4" fill="var(--drink-white)" />
+            <rect x="24" y="78" width="20" height="5" rx="2.5" fill="var(--drink-lemon)" />
+          </g>
+          <g transform="translate(158,38)">
+            <rect x="26" y="10" width="14" height="9" rx="3" fill="var(--vsoy-green)" stroke="var(--drink-ink)" stroke-width="2.5" />
+            <rect x="8" y="19" width="50" height="101" rx="6" fill="var(--vsoy-green-soft)" stroke="var(--drink-ink)" stroke-width="3.4" />
+            <rect x="8" y="19" width="50" height="18" rx="5" fill="var(--vsoy-green)" stroke="var(--drink-ink)" stroke-width="2.5" />
+            <rect x="14" y="52" width="38" height="18" rx="9" fill="var(--vsoy-green)" stroke="var(--drink-ink)" stroke-width="2.2" />
+            <rect x="20" y="59" width="26" height="4" rx="2" fill="var(--drink-white)" />
+            <ellipse cx="26" cy="92" rx="6" ry="4" fill="var(--vsoy-grain)" stroke="var(--drink-ink)" stroke-width="2" transform="rotate(-18 26 92)" />
+            <ellipse cx="42" cy="94" rx="6" ry="4" fill="var(--vsoy-grain)" stroke="var(--drink-ink)" stroke-width="2" transform="rotate(18 42 94)" />
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 1.5: Learn First Mini-Classroom -->
+  <section class="screen" id="screen-learn" aria-labelledby="learn-heading">
+    <div class="learn-card">
+      <div class="learn-header">
+        <h2 class="learn-title" id="learn-heading">Learn <em>3 Words</em> First!</h2>
+        <p class="learn-sub" id="learn-subtitle">Look at these 3 easy words before we play.</p>
+      </div>
+      <div class="learn-grid">
+        <article class="concept-card is-sugar">
+          <span class="concept-icon-circle" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z"/><path d="M12 12L20 7.5"/><path d="M12 12V21"/><path d="M12 12L4 7.5"/></svg>
+          </span>
+          <h3 class="concept-title" id="learn-sugar-title">Sugar</h3>
+          <p class="concept-desc" id="learn-sugar-desc">Sweet! Too much hurts our teeth.</p>
+          <span class="learn-goal-pill" id="learn-sugar-goal">Less is better!</span>
+        </article>
+        <article class="concept-card is-protein">
+          <span class="concept-icon-circle" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M4 18c2-4 5-5 8-4 2-4 6-5 8-2 1 2 0 6-3 7H7c-2 0-4-1-3-1z"/><path d="M11 10c1-2 3-3 5-2"/></svg>
+          </span>
+          <h3 class="concept-title" id="learn-protein-title">Protein</h3>
+          <p class="concept-desc" id="learn-protein-desc">Helps us grow big and strong!</p>
+          <span class="learn-goal-pill" id="learn-protein-goal">More is better!</span>
+        </article>
+        <article class="concept-card is-calories">
+          <span class="concept-icon-circle" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M13.5 2.5C13.5 2.5 19 6.8 19 12.2C19 16.5 15.9 20 12 20C8.1 20 5 16.5 5 12.2C5 9.6 6.3 7.2 8.1 5.6C8.1 7.6 9.3 8.8 10.5 8.8C11.9 8.8 12.7 7.4 12.7 5.5C12.7 4.4 13.1 3.3 13.5 2.5Z"/></svg>
+          </span>
+          <h3 class="concept-title" id="learn-cal-title">Calories</h3>
+          <p class="concept-desc" id="learn-cal-desc">Energy for our body to play!</p>
+          <span class="learn-goal-pill" id="learn-cal-goal">Light is good!</span>
+        </article>
+      </div>
+      <div class="learn-cta-wrap">
+        <button type="button" class="btn btn-primary btn-jumbo" id="learn-play-btn" onclick="startQuiz()">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+          <span id="learn-play-text">Let's Play!</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 2: Quiz Screen -->
+  <section class="screen" id="screen-quiz" aria-labelledby="quiz-question-title">
+    <div class="quiz-hud">
+      <div class="hud-pills">
+        <span class="round-pill" id="question-counter-badge">1 / 6</span>
+        <span class="category-pill" id="quiz-category-label">Tummy Drinks</span>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-seg is-current" id="seg-0"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <div class="progress-seg" id="seg-1"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <div class="progress-seg" id="seg-2"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <div class="progress-seg" id="seg-3"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <div class="progress-seg" id="seg-4"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <div class="progress-seg" id="seg-5"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+      </div>
+      <span class="score-pill" id="live-score-pill">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        0 / 6
+      </span>
+    </div>
+    <div class="question-banner">
+      <h2 class="question-heading" id="quiz-question-title">Which drink is better?</h2>
+    </div>
+    <div class="choices-grid" id="options-list" role="radiogroup" aria-label="Drink choices"></div>
+    <div class="quiz-submit-wrap">
+      <button type="button" class="btn btn-primary" id="submit-answer-btn" disabled onclick="submitAnswer()">
+        Tap a Drink!
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: Summary Screen -->
+  <section class="screen" id="screen-summary" aria-labelledby="well-done-heading">
+    <div class="summary-hero-card">
+      <div>
+        <h2 class="summary-title" id="well-done-heading">Well <em>Done!</em></h2>
+        <p class="summary-rank" id="summary-rank-text">Super Star!</p>
+      </div>
+      <svg width="76" height="76" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="36" cy="36" r="34" fill="var(--stage-lemon)" />
+        <path d="M 18 16 L 54 16 L 49 40 C 47 48 25 48 23 40 Z" fill="var(--drink-gold)" stroke="var(--drink-ink)" stroke-width="3" stroke-linejoin="round" />
+        <path d="M 18 21 C 8 21 8 36 21 36" fill="none" stroke="var(--drink-ink)" stroke-width="3" stroke-linecap="round" />
+        <path d="M 54 21 C 64 21 64 36 51 36" fill="none" stroke="var(--drink-ink)" stroke-width="3" stroke-linecap="round" />
+        <rect x="32" y="46" width="8" height="10" fill="var(--drink-ink)" />
+        <rect x="22" y="54" width="28" height="7" rx="3.5" fill="var(--primary)" stroke="var(--drink-ink)" stroke-width="2.5" />
+        <polygon points="36,21 38.5,28 45.5,28 40,32.5 42,39.5 36,35 30,39.5 32,32.5 26.5,28 33.5,28" fill="var(--drink-white)" stroke="var(--drink-ink)" stroke-width="2" stroke-linejoin="round" />
+      </svg>
+    </div>
+    <div class="score-summary-card">
+      <div class="summary-stars-shelf" id="summary-stars-shelf" aria-hidden="true"></div>
+      <div class="score-metrics-row">
+        <span class="big-score" id="final-score-text">0 / 6</span>
+        <span class="accuracy-badge" id="final-accuracy-badge">0%</span>
+      </div>
+      <div class="accuracy-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="accuracy-progressbar">
+        <div class="accuracy-bar-fill" id="accuracy-bar-fill" style="width: 0%;"></div>
+      </div>
+      <div class="breakdown-grid" id="summary-breakdown-grid" aria-label="Round results"></div>
+    </div>
+    <div class="summary-actions">
+      <button type="button" class="btn btn-primary btn-jumbo" id="play-again-btn" onclick="playAgain()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+        <span id="play-again-text">Play Again!</span>
+      </button>
+    </div>
+  </section>
+
+</div>
+
+<footer class="game-footer-note" aria-label="Source and nutrition note">
+  <p>Note: The nutritional scores are based on information from actual product labels, comparing the calorie, sugar, and protein content for equivalent serving sizes. All images of drinks are sourced from the internet for educational purposes.</p>
+</footer>
+
+<!-- SIMPLIFIED ONE-SCREEN POP-UP FEEDBACK MODAL -->
+<div class="modal-backdrop" id="feedback-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="feedback-header-text">
+  <div class="feedback-modal">
+    <div class="verdict-pill is-correct" id="feedback-header-badge">
+      <span class="verdict-left">
+        <span id="feedback-face-icon" aria-hidden="true"></span>
+        <span id="feedback-header-text">Correct!</span>
+      </span>
+      <span class="verdict-star-burst" id="feedback-points-tag"></span>
+    </div>
+    <div class="pictorial-faceoff-stage" id="pictorial-faceoff-stage"></div>
+    <div class="metrics-split-grid">
+      <section class="metric-zone is-sugar" id="zone-sugar" aria-label="Sugar">
+        <div class="metric-zone-head">
+          <span class="metric-zone-title-wrap">
+            <span class="metric-icon-badge" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z"/><path d="M12 12L20 7.5"/><path d="M12 12V21"/><path d="M12 12L4 7.5"/></svg>
+            </span>
+            <span class="metric-zone-title" id="modal-sugar-title">Sugar</span>
+          </span>
+          <span class="metric-goal-pill" id="sugar-unit-label">Less</span>
+        </div>
+        <div class="metric-bars-list" id="sugar-bars-container"></div>
+      </section>
+      <section class="metric-zone is-protein" id="zone-protein" aria-label="Protein">
+        <div class="metric-zone-head">
+          <span class="metric-zone-title-wrap">
+            <span class="metric-icon-badge" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+            <span class="metric-zone-title" id="modal-protein-title">Protein</span>
+          </span>
+          <span class="metric-goal-pill" id="protein-unit-label">More</span>
+        </div>
+        <div class="metric-bars-list" id="protein-bars-container"></div>
+      </section>
+      <section class="metric-zone is-calories" id="zone-calories" aria-label="Calories">
+        <div class="metric-zone-head">
+          <span class="metric-zone-title-wrap">
+            <span class="metric-icon-badge" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M13.5 2.5C13.5 2.5 19 6.8 19 12.2C19 16.5 15.9 20 12 20C8.1 20 5 16.5 5 12.2C5 9.6 6.3 7.2 8.1 5.6C8.1 7.6 9.3 8.8 10.5 8.8C11.9 8.8 12.7 7.4 12.7 5.5C12.7 4.4 13.1 3.3 13.5 2.5Z"/></svg>
+            </span>
+            <span class="metric-zone-title" id="modal-cal-title">Calories</span>
+          </span>
+          <span class="metric-goal-pill" id="comparison-unit-label">Energy</span>
+        </div>
+        <div class="metric-bars-list" id="calorie-bars-container"></div>
+      </section>
+    </div>
+    <button type="button" class="btn btn-primary modal-next-btn" id="next-question-btn" onclick="nextQuestion()">
+      Next &rarr;
+    </button>
+  </div>
+</div>
+
+<!-- Single Combined PIN-Locked Teacher Database Modal (accessible via Alt+Shift+A or ?admin=1) -->
+<div class="modal-backdrop" id="admin-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title">
+  <div class="admin-modal">
+    <div class="admin-header">
+      <h2 class="admin-title" id="admin-modal-title">Teacher Database &mdash; Quiz Submissions</h2>
+      <button type="button" class="btn btn-outline btn-sm" onclick="closeAdminModal()">Close</button>
+    </div>
+    <div class="admin-lock-panel" id="admin-lock-panel">
+      <p class="admin-lock-desc" id="admin-lock-desc">Enter the Teacher PIN to view records, configure Google Sheets sync, or export CSV.</p>
+      <div class="admin-pin-row">
+        <div class="admin-input-group">
+          <label class="admin-input-label" for="admin-pin-input" id="admin-pin-label">Teacher PIN (4–12 characters)</label>
+          <input type="password" class="admin-url-input" id="admin-pin-input" autocomplete="off" maxlength="32" onkeydown="handlePinKeydown(event)">
+        </div>
+        <div class="admin-input-group" id="admin-pin-confirm-group" hidden>
+          <label class="admin-input-label" for="admin-pin-confirm-input">Confirm New Teacher PIN</label>
+          <input type="password" class="admin-url-input" id="admin-pin-confirm-input" autocomplete="off" maxlength="32" onkeydown="handlePinKeydown(event)">
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="admin-unlock-btn" onclick="submitAdminPin()">Unlock Database</button>
+      </div>
+      <p class="admin-feedback-msg" id="admin-lock-msg" role="status"></p>
+    </div>
+    <div class="admin-unlocked-panel" id="admin-unlocked-panel" hidden>
+      <div class="admin-config-row">
+        <div class="admin-input-group">
+          <label class="admin-input-label" for="admin-webapp-url">Google Apps Script Web App URL (optional override)</label>
+          <input
+            type="url"
+            class="admin-url-input"
+            id="admin-webapp-url"
+            placeholder="Paste Apps Script /exec URL to override or sync"
+          >
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" onclick="saveWebAppUrl()">Save URL</button>
+      </div>
+      <p class="admin-feedback-msg" id="admin-url-msg" role="status"></p>
+      <div class="admin-config-row">
+        <div class="admin-input-group">
+          <label class="admin-input-label" for="admin-new-pin-input">Update Teacher PIN (optional, 4–12 chars)</label>
+          <input type="password" class="admin-url-input" id="admin-new-pin-input" autocomplete="new-password" maxlength="32">
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" onclick="updateAdminPin()">Update PIN</button>
+      </div>
+      <p class="admin-feedback-msg" id="admin-pin-change-msg" role="status"></p>
+      <div class="admin-table-wrap">
+        <table class="admin-table" aria-label="Logged quiz submissions">
+          <thead>
+            <tr>
+              <th>Time_Stamp</th>
+              <th>Q1</th>
+              <th>Q2</th>
+              <th>Q3</th>
+              <th>Q4</th>
+              <th>Q5</th>
+              <th>Q6</th>
+              <th>Score</th>
+              <th>Total</th>
+              <th>Accuracy</th>
+            </tr>
+          </thead>
+          <tbody id="admin-table-body"></tbody>
+        </table>
+      </div>
+      <div class="admin-actions">
+        <p class="admin-status-note" id="admin-status-note">0 rows logged.</p>
+        <div class="admin-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="admin-clear-btn" onclick="clearAdminLogs(this)">Clear Logs</button>
+          <button type="button" class="btn btn-secondary btn-sm" onclick="exportSheetsCsv()">Export Google Sheets CSV</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+<api-shim></api-shim>
+<script>
+/* ============================================================================
+   GOOGLE APPS SCRIPT ENDPOINT & DRINK IMAGE SLOTS (01 to 12)
+============================================================================ */
+const DEFAULT_WEB_APP_URL = `https://script.google.com/macros/s/AKfycbzADB9mVf9eQ-u30RL3B9llc_hI4NhKCMYh5Ld9HcFRRVoXTWxW7SgzCQxW2IU92rgHRQ/exec`;
+
+const DRINK_IMAGE_SLOTS = {
+  yakultAceLight: {
+    slotNumber: `01`,
+    round: 1,
+    slotFilename: `Images/yakult-ace-light-Photoroom.png`,
+    label: `Yakult Ace Light`,
+    customImageSrc: `Images/yakult-ace-light-Photoroom.png`
+  },
+  yakultAce: {
+    slotNumber: `02`,
+    round: 1,
+    slotFilename: `Images/yakult-ace-Photoroom.png`,
+    label: `Yakult Ace`,
+    customImageSrc: `Images/yakult-ace-Photoroom.png`
+  },
+  lactelMixedBerries: {
+    slotNumber: `03`,
+    round: 2,
+    slotFilename: `Images/Lactel-Fat-Free-Yogurt-Mixed-Berries-Photoroom.png`,
+    label: `Lactel Mixed Berries`,
+    customImageSrc: `Images/Lactel-Fat-Free-Yogurt-Mixed-Berries-Photoroom.png`
+  },
+  lactelNaturalSet: {
+    slotNumber: `04`,
+    round: 2,
+    slotFilename: `Images/Lactel-Natural-Set-Yogurt-Photoroom.png`,
+    label: `Lactel Natural Yogurt`,
+    customImageSrc: `Images/Lactel-Natural-Set-Yogurt-Photoroom.png`
+  },
+  pokkaGreenTea: {
+    slotNumber: `05`,
+    round: 3,
+    slotFilename: `Images/pokka-green-tea.png`,
+    label: `Pokka Green Tea`,
+    customImageSrc: `Images/pokka-green-tea.png`
+  },
+  yeosGreenTea: {
+    slotNumber: `06`,
+    round: 3,
+    slotFilename: `Images/yeos-green-tea.png`,
+    label: `Yeo's Green Tea`,
+    customImageSrc: `Images/yeos-green-tea.png`
+  },
+  freshCoconut: {
+    slotNumber: `07`,
+    round: 4,
+    slotFilename: `Images/fresh-coconut-water-Photoroom.png`,
+    label: `Fresh Coconut Water`,
+    customImageSrc: `Images/fresh-coconut-water-Photoroom.png`
+  },
+  kartaCoconut: {
+    slotNumber: `08`,
+    round: 4,
+    slotFilename: `Images/karta-100-coconut-water-Photoroom.png`,
+    label: `Karta Coconut Water`,
+    customImageSrc: `Images/karta-100-coconut-water-Photoroom.png`
+  },
+  vsoyMultiGrain: {
+    slotNumber: `09`,
+    round: 5,
+    slotFilename: `Images/vsoy-200ml-Photoroom.png`,
+    label: `V-Soy Multi-Grain`,
+    customImageSrc: `Images/vsoy-200ml-Photoroom.png`
+  },
+  vsoyNoSugar: {
+    slotNumber: `10`,
+    round: 5,
+    slotFilename: `Images/vsoy-no-sugar-200ml-Photoroom.png`,
+    label: `V-Soy No Sugar Added`,
+    customImageSrc: `Images/vsoy-no-sugar-200ml-Photoroom.png`
+  },
+  farmFreshMilk: {
+    slotNumber: `11`,
+    round: 6,
+    slotFilename: `Images/Farm-Fresh-Fresh-Milk-Photoroom.png`,
+    label: `Farm Fresh Milk`,
+    customImageSrc: `Images/Farm-Fresh-Fresh-Milk-Photoroom.png`
+  },
+  oatsideOriginal: {
+    slotNumber: `12`,
+    round: 6,
+    slotFilename: `Images/Oatside-Oat-Milk-(Original)-Photoroom.png`,
+    label: `Oatside Oat Milk`,
+    customImageSrc: `Images/Oatside-Oat-Milk-(Original)-Photoroom.png`
+  }
+};
+
+const MAX_PIN_ATTEMPTS = 5;
+const LOCKOUT_MS = 60000;
+
+/* Bilingual UI Dictionary (ENG | 中文) */
+const UI_TEXT = {
+  en: {
+    topBrand: `Healthy Drink Quiz`,
+    home: `Home`,
+    startTitleHtml: `Find Out The More <em>Healthy</em> Drink`,
+    startSubtitle: `Look at 2 drinks. Pick the better one and win stars!`,
+    startBtn: `Start!`,
+    learnTitleHtml: `Learn <em>3 Words</em> First!`,
+    learnSubtitle: `Look at these 3 easy words before we play.`,
+    sugarTitle: `Sugar`,
+    sugarDesc: `Sweet! Too much hurts our teeth.`,
+    sugarGoal: `Less is better!`,
+    proteinTitle: `Protein`,
+    proteinDesc: `Helps us grow big and strong!`,
+    proteinGoal: `More is better!`,
+    calTitle: `Calories`,
+    calDesc: `Energy for our body to play!`,
+    calGoal: `Light is good!`,
+    learnPlayBtn: `Let's Play!`,
+    pickedChip: `Picked`,
+    tapDrinkFirst: `Tap a Drink!`,
+    checkPickBtn: `Check!`,
+    correctTitle: `Correct!`,
+    wrongTitle: `Try Again!`,
+    starEarned: `+1 Star`,
+    lookBadge: `Look!`,
+    betterBadge: `Better`,
+    youBadge: `You`,
+    modalSugarGoal: `Less`,
+    modalProteinGoal: `More`,
+    modalCalGoal: `Energy`,
+    bothZeroSame: `Both 0 g (Same)`,
+    nextDrinkBtn: `Next →`,
+    seeStarsBtn: `See Stars! →`,
+    summaryTitleHtml: `Well <em>Done!</em>`,
+    rankSuper: `Super Star!`,
+    rankGreat: `Great Job!`,
+    rankGood: `Good Try!`,
+    starsLabel: `Stars`,
+    statusHit: `Star!`,
+    statusMiss: `Look`,
+    playAgainBtn: `Play Again!`
+  },
+  zh: {
+    topBrand: `健康饮品小问答`,
+    home: `回首页`,
+    startTitleHtml: `找找看，哪杯更<em>健康</em>？`,
+    startSubtitle: `看看两杯饮品，选出更棒的那一杯，赢取小星星！`,
+    startBtn: `开始！`,
+    learnTitleHtml: `先认识 <em>3 个小词</em>！`,
+    learnSubtitle: `玩游戏前，先看看这 3 张小卡片。`,
+    sugarTitle: `糖（Sugar）`,
+    sugarDesc: `甜丝丝的！吃太多会让牙齿痛痛。`,
+    sugarGoal: `越少越好！`,
+    proteinTitle: `蛋白质（Protein）`,
+    proteinDesc: `帮我们长高、变强壮！`,
+    proteinGoal: `越多越好！`,
+    calTitle: `热量（Calories）`,
+    calDesc: `身体的小电池，给我们力气玩！`,
+    calGoal: `刚刚好最棒！`,
+    learnPlayBtn: `开始玩！`,
+    pickedChip: `已选`,
+    tapDrinkFirst: `点一杯饮品！`,
+    checkPickBtn: `看答案！`,
+    correctTitle: `答对了！`,
+    wrongTitle: `再试一次！`,
+    starEarned: `+1 颗星`,
+    lookBadge: `看一看`,
+    betterBadge: `更棒`,
+    youBadge: `你选的`,
+    modalSugarGoal: `越少越好`,
+    modalProteinGoal: `越多越好`,
+    modalCalGoal: `能量`,
+    bothZeroSame: `都是 0 g（一样）`,
+    nextDrinkBtn: `下一杯 →`,
+    seeStarsBtn: `看星星！→`,
+    summaryTitleHtml: `做得<em>好棒！</em>`,
+    rankSuper: `超级小明星！`,
+    rankGreat: `表现很棒！`,
+    rankGood: `继续加油！`,
+    starsLabel: `颗星`,
+    statusHit: `星星！`,
+    statusMiss: `看一看`,
+    playAgainBtn: `再玩一次！`
+  }
+};
+
+const STAR_SVG_HTML = `<svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`;
+const SMILEY_HAPPY_SVG = `<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2.5 4 2.5 4-2.5 4-2.5"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>`;
+const SMILEY_TRY_SVG = `<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"/><path d="M8 15h8"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>`;
+const CROWN_SVG = `<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M2 19h20v2H2v-2zm1.5-2L2 7l5.5 4L12 4l4.5 7L22 7l-1.5 10h-17z"/></svg>`;
+const CHECK_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><polyline points="20 6 9 17 4 12"/></svg>`;
+const RETRY_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>`;
+
+const FALLBACK_DRINK_SVG = `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <ellipse cx="70" cy="124" rx="34" ry="6" fill="var(--outline-variant)" opacity="0.7" />
+  <rect x="44" y="28" width="52" height="90" rx="12" fill="var(--surface-container)" stroke="var(--drink-ink)" stroke-width="3.6" />
+  <rect x="56" y="16" width="28" height="12" rx="4" fill="var(--primary)" stroke="var(--drink-ink)" stroke-width="3" />
+  <circle cx="70" cy="72" r="14" fill="var(--drink-gold-soft)" stroke="var(--drink-ink)" stroke-width="2.6" />
+</svg>`;
+
+const CHOICE_SVGS = {
+  yakultAceLight: `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="70" cy="126" rx="30" ry="6" fill="var(--outline-variant)" opacity="0.7" />
+    <path d="M 48 18 L 92 18 L 95 28 L 45 28 Z" fill="var(--yakult-light-blue)" stroke="var(--drink-ink)" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M 46 28 Q 52 33 58 28 Q 64 33 70 28 Q 76 33 82 28 Q 88 33 94 28" fill="none" stroke="var(--drink-ink)" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M 52 29 L 88 29 C 88 40 99 44 99 57 L 94 70 L 99 84 L 99 114 C 99 121 91 125 70 125 C 49 125 41 121 41 114 L 41 84 L 46 70 L 41 57 C 41 44 52 40 52 29 Z" fill="var(--yakult-light-pale)" stroke="var(--drink-ink)" stroke-width="3.8" stroke-linejoin="round" />
+    <path d="M 46 92 L 94 92 L 94 113 C 94 117 86 120 70 120 C 54 120 46 117 46 113 Z" fill="var(--yakult-milk)" opacity="0.85" />
+    <path d="M 43 56 L 97 56 L 93 70 L 97 84 L 43 84 L 47 70 Z" fill="var(--yakult-light-blue)" stroke="var(--drink-ink)" stroke-width="3" stroke-linejoin="round" />
+    <rect x="52" y="61" width="36" height="7" rx="3.5" fill="var(--drink-white)" />
+    <rect x="56" y="72" width="28" height="7" rx="3.5" fill="var(--drink-lemon)" />
+  </svg>`,
+  yakultAce: `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="70" cy="126" rx="30" ry="6" fill="var(--outline-variant)" opacity="0.7" />
+    <path d="M 48 18 L 92 18 L 95 28 L 45 28 Z" fill="var(--yakult-red)" stroke="var(--drink-ink)" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M 46 28 Q 52 33 58 28 Q 64 33 70 28 Q 76 33 82 28 Q 88 33 94 28" fill="none" stroke="var(--drink-ink)" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M 52 29 L 88 29 C 88 40 99 44 99 57 L 94 70 L 99 84 L 99 114 C 99 121 91 125 70 125 C 49 125 41 121 41 114 L 41 84 L 46 70 L 41 57 C 41 44 52 40 52 29 Z" fill="var(--yakult-milk)" stroke="var(--drink-ink)" stroke-width="3.8" stroke-linejoin="round" />
+    <path d="M 43 56 L 97 56 L 93 70 L 97 84 L 43 84 L 47 70 Z" fill="var(--yakult-red)" stroke="var(--drink-ink)" stroke-width="3" stroke-linejoin="round" />
+    <rect x="51" y="62" width="38" height="8" rx="4" fill="var(--drink-white)" />
+    <rect x="58" y="73" width="24" height="5" rx="2.5" fill="var(--drink-cream)" opacity="0.85" />
+  </svg>`,
+  lactelMixedBerries: `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="70" cy="124" rx="44" ry="7" fill="var(--outline-variant)" opacity="0.7" />
+    <polygon points="24,42 116,42 104,120 36,120" fill="var(--lactel-berry-soft)" stroke="var(--drink-ink)" stroke-width="3.8" stroke-linejoin="round" />
+    <rect x="18" y="28" width="104" height="16" rx="8" fill="var(--lactel-berry-lid)" stroke="var(--drink-ink)" stroke-width="3.5" />
+    <rect x="30" y="22" width="80" height="7" rx="3.5" fill="var(--lactel-berry-band)" stroke="var(--drink-ink)" stroke-width="2.8" />
+    <polygon points="27,54 113,54 108,82 32,82" fill="var(--drink-white)" stroke="var(--drink-ink)" stroke-width="2.5" />
+    <rect x="38" y="59" width="64" height="11" rx="5.5" fill="var(--lactel-berry-band)" />
+    <rect x="48" y="62.5" width="44" height="4" rx="2" fill="var(--drink-white)" />
+    <circle cx="52" cy="98" r="10" fill="var(--lactel-blueberry)" stroke="var(--drink-ink)" stroke-width="2.6" />
+    <circle cx="88" cy="98" r="10" fill="var(--lactel-raspberry)" stroke="var(--drink-ink)" stroke-width="2.6" />
+    <path d="M 62 94 Q 70 80 78 94 Q 78 112 70 114 Q 62 112 62 94 Z" fill="var(--yakult-red)" stroke="var(--drink-ink)" stroke-width="2.6" />
+  </svg>`,
+  lactelNaturalSet: `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="70" cy="124" rx="44" ry="7" fill="var(--outline-variant)" opacity="0.7" />
+    <polygon points="24,42 116,42 104,120 36,120" fill="var(--drink-white)" stroke="var(--drink-ink)" stroke-width="3.8" stroke-linejoin="round" />
+    <rect x="18" y="28" width="104" height="16" rx="8" fill="var(--lactel-natural-blue)" stroke="var(--drink-ink)" stroke-width="3.5" />
+    <rect x="30" y="22" width="80" height="7" rx="3.5" fill="var(--lactel-natural-soft)" stroke="var(--drink-ink)" stroke-width="2.8" />
+    <polygon points="27,54 113,54 106,92 34,92" fill="var(--lactel-natural-soft)" stroke="var(--drink-ink)" stroke-width="2.5" />
+    <rect x="38" y="60" width="64" height="12" rx="6" fill="var(--lactel-natural-blue)" />
+    <rect x="46" y="64" width="48" height="4" rx="2" fill="var(--drink-white)" />
+    <path d="M 52 104 Q 61 92 70 100 Q 79 92 88 104 Q 70 114 52 104 Z" fill="var(--drink-cream)" stroke="var(--drink-ink)" stroke-width="2.6" stroke-linejoin="round" />
+  </svg>`,
+  pokkaGreenTea: `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="70" cy="126" rx="34" ry="6" fill="var(--outline-variant)" opacity="0.7" />
+    <rect x="55" y="13" width="30" height="11" rx="4" fill="var(--drink-white)" stroke="var(--drink-ink)" stroke-width="3.2" />
+    <path d="M 57 24 L 83 24 L 96 44 L 96 116 C 96 122 89 125 70 125 C 51 125 44 122 44 116 L 44 44 Z" fill="var(--pokka-tea-gold)" stroke="var(--drink-ink)" stroke-width="3.8" stroke-linejoin="round" />
+    <rect x="44" y="56" width="52" height="44" fill="var(--pokka-green)" stroke="var(--drink-ink)" stroke-width="3" />
+    <rect x="50" y="63" width="40" height="10" rx="5" fill="var(--drink-white)" />
+    <rect x="54" y="79" width="32" height="7" rx="3.5" fill="var(--drink-lemon)" />
+  </svg>`,
+  yeosGreenTea: `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="70" cy="126" rx="38" ry="6" fill="var(--outline-variant)" opacity="0.7" />
+    <path d="M 98 28 L 98 104" stroke="var(--yeos-green)" stroke-width="6.5" stroke-linecap="round" />
+    <path d="M 98 28 L 112 22" stroke="var(--yeos-green)" stroke-width="5.5" stroke-linecap="round" />
+    <rect x="36" y="20" width="66" height="102" rx="7" fill="var(--yeos-cream)" stroke="var(--drink-ink)" stroke-width="3.8" />
+    <rect x="36" y="20" width="66" height="24" rx="5" fill="var(--yeos-green)" stroke="var(--drink-ink)" stroke-width="3" />
+    <rect x="46" y="28" width="46" height="8" rx="4" fill="var(--drink-white)" />
+    <path d="M 36 86 Q 69 72 102 86 L 102 122 L 36 122 Z" fill="var(--yeos-green-dark)" stroke="var(--drink-ink)" stroke-width="2.8" />
+    <circle cx="69" cy="64" r="16" fill="var(--yeos-amber)" stroke="var(--drink-ink)" stroke-width="2.6" />
+  </svg>`,
+  freshCoconut: `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="70" cy="125" rx="42" ry="7" fill="var(--outline-variant)" opacity="0.7" />
+    <rect x="78" y="10" width="9" height="46" rx="4.5" fill="var(--primary)" stroke="var(--drink-ink)" stroke-width="2.6" transform="rotate(14 82 33)" />
+    <ellipse cx="70" cy="84" rx="44" ry="40" fill="var(--coconut-shell)" stroke="var(--drink-ink)" stroke-width="3.8" />
+    <ellipse cx="70" cy="52" rx="30" ry="12" fill="var(--drink-white)" stroke="var(--drink-ink)" stroke-width="3.4" />
+    <ellipse cx="70" cy="52" rx="20" ry="7.5" fill="var(--coconut-water)" stroke="var(--drink-ink)" stroke-width="2.2" />
+    <circle cx="56" cy="86" r="3.4" fill="var(--drink-white)" />
+    <circle cx="84" cy="86" r="3.4" fill="var(--drink-white)" />
+    <path d="M 62 95 Q 70 102 78 95" fill="none" stroke="var(--drink-white)" stroke-width="3.4" stroke-linecap="round" />
+  </svg>`,
+  kartaCoconut: `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="70" cy="126" rx="36" ry="6" fill="var(--outline-variant)" opacity="0.7" />
+    <rect x="64" y="13" width="18" height="10" rx="3" fill="var(--karta-teal)" stroke="var(--drink-ink)" stroke-width="3" />
+    <rect x="36" y="23" width="68" height="100" rx="7" fill="var(--drink-white)" stroke="var(--drink-ink)" stroke-width="3.8" />
+    <path d="M 36 23 L 104 23 L 104 42 Q 70 50 36 42 Z" fill="var(--karta-teal)" stroke="var(--drink-ink)" stroke-width="2.5" />
+    <circle cx="70" cy="64" r="17" fill="var(--karta-teal)" stroke="var(--drink-ink)" stroke-width="2.8" />
+    <rect x="57" y="61" width="26" height="6" rx="3" fill="var(--drink-white)" />
+    <circle cx="70" cy="104" r="11" fill="var(--coconut-shell)" stroke="var(--drink-ink)" stroke-width="2.4" />
+    <circle cx="70" cy="104" r="6" fill="var(--drink-white)" />
+  </svg>`,
+  vsoyMultiGrain: `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="70" cy="126" rx="36" ry="6" fill="var(--outline-variant)" opacity="0.7" />
+    <rect x="64" y="13" width="18" height="10" rx="3" fill="var(--vsoy-purple)" stroke="var(--drink-ink)" stroke-width="3" />
+    <rect x="36" y="23" width="68" height="100" rx="7" fill="var(--vsoy-tan)" stroke="var(--drink-ink)" stroke-width="3.8" />
+    <path d="M 36 23 L 104 23 L 104 46 L 36 46 Z" fill="var(--vsoy-purple)" stroke="var(--drink-ink)" stroke-width="2.6" />
+    <rect x="50" y="31" width="40" height="7" rx="3.5" fill="var(--drink-white)" />
+    <rect x="42" y="56" width="56" height="18" rx="9" fill="var(--vsoy-purple-light)" stroke="var(--vsoy-purple)" stroke-width="2.5" />
+    <ellipse cx="56" cy="96" rx="7" ry="4.5" fill="var(--vsoy-grain)" stroke="var(--drink-ink)" stroke-width="2.2" transform="rotate(-20 56 96)" />
+    <ellipse cx="70" cy="92" rx="7" ry="4.5" fill="var(--drink-lemon)" stroke="var(--drink-ink)" stroke-width="2.2" />
+    <ellipse cx="84" cy="96" rx="7" ry="4.5" fill="var(--vsoy-grain)" stroke="var(--drink-ink)" stroke-width="2.2" transform="rotate(20 84 96)" />
+  </svg>`,
+  vsoyNoSugar: `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="70" cy="126" rx="36" ry="6" fill="var(--outline-variant)" opacity="0.7" />
+    <rect x="64" y="13" width="18" height="10" rx="3" fill="var(--vsoy-green)" stroke="var(--drink-ink)" stroke-width="3" />
+    <rect x="36" y="23" width="68" height="100" rx="7" fill="var(--vsoy-green-soft)" stroke="var(--drink-ink)" stroke-width="3.8" />
+    <path d="M 36 23 L 104 23 L 104 46 L 36 46 Z" fill="var(--vsoy-green)" stroke="var(--drink-ink)" stroke-width="2.6" />
+    <rect x="50" y="31" width="40" height="7" rx="3.5" fill="var(--drink-white)" />
+    <rect x="41" y="55" width="58" height="22" rx="11" fill="var(--vsoy-green)" stroke="var(--drink-ink)" stroke-width="2.4" />
+    <rect x="49" y="61" width="42" height="4.5" rx="2.2" fill="var(--drink-white)" />
+    <ellipse cx="56" cy="98" rx="7" ry="4.5" fill="var(--vsoy-grain)" stroke="var(--drink-ink)" stroke-width="2.2" transform="rotate(-20 56 98)" />
+    <ellipse cx="84" cy="98" rx="7" ry="4.5" fill="var(--vsoy-grain)" stroke="var(--drink-ink)" stroke-width="2.2" transform="rotate(20 84 98)" />
+  </svg>`,
+  farmFreshMilk: `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="70" cy="126" rx="38" ry="6" fill="var(--outline-variant)" opacity="0.7" />
+    <rect x="65" y="13" width="16" height="9" rx="3" fill="var(--farmfresh-red)" stroke="var(--drink-ink)" stroke-width="2.8" />
+    <polygon points="40,22 100,22 106,38 34,38" fill="var(--drink-white)" stroke="var(--drink-ink)" stroke-width="3.6" stroke-linejoin="round" />
+    <rect x="34" y="38" width="72" height="84" rx="5" fill="var(--farmfresh-sky)" stroke="var(--drink-ink)" stroke-width="3.8" />
+    <path d="M 34 86 Q 58 72 80 84 Q 94 78 106 86 L 106 122 L 34 122 Z" fill="var(--farmfresh-grass)" stroke="var(--drink-ink)" stroke-width="2.6" />
+    <rect x="44" y="46" width="52" height="17" rx="8.5" fill="var(--farmfresh-red)" stroke="var(--drink-ink)" stroke-width="2.4" />
+    <rect x="52" y="52.5" width="36" height="4.5" rx="2.2" fill="var(--drink-white)" />
+    <ellipse cx="70" cy="100" rx="16" ry="10" fill="var(--drink-white)" stroke="var(--drink-ink)" stroke-width="2.5" />
+    <circle cx="64" cy="98" r="3.2" fill="var(--drink-ink)" />
+    <circle cx="76" cy="102" r="2.8" fill="var(--drink-ink)" />
+  </svg>`,
+  oatsideOriginal: `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="70" cy="126" rx="38" ry="6" fill="var(--outline-variant)" opacity="0.7" />
+    <rect x="65" y="13" width="16" height="9" rx="3" fill="var(--oatside-brown)" stroke="var(--drink-ink)" stroke-width="2.8" />
+    <polygon points="40,22 100,22 106,38 34,38" fill="var(--oatside-brown)" stroke="var(--drink-ink)" stroke-width="3.6" stroke-linejoin="round" />
+    <rect x="34" y="38" width="72" height="84" rx="5" fill="var(--oatside-beige)" stroke="var(--drink-ink)" stroke-width="3.8" />
+    <circle cx="56" cy="60" r="6" fill="var(--oatside-brown)" />
+    <circle cx="84" cy="60" r="6" fill="var(--oatside-brown)" />
+    <circle cx="70" cy="70" r="16" fill="var(--oatside-tan)" stroke="var(--drink-ink)" stroke-width="2.8" />
+    <circle cx="64" cy="68" r="2.4" fill="var(--drink-ink)" />
+    <circle cx="76" cy="68" r="2.4" fill="var(--drink-ink)" />
+    <ellipse cx="70" cy="74" rx="5" ry="3.5" fill="var(--drink-cream)" />
+    <rect x="42" y="96" width="56" height="15" rx="7.5" fill="var(--oatside-brown)" />
+  </svg>`
+};
+
+/* Quiz data: exact nutrition numbers preserved, kindergarten-friendly bilingual labels */
+const QUIZ_DATA = [
+  {
+    id: `yakult-comparison`,
+    category: { en: `Tummy Drinks`, zh: `益生菌饮品` },
+    shortLabel: { en: `Yakult`, zh: `益力多` },
+    question: {
+      en: `Which drink has less sugar?`,
+      zh: `哪一瓶的糖比较少？`
+    },
+    correctIndex: 0,
+    options: [
+      {
+        letter: `A`,
+        name: { en: `Yakult Ace Light`, zh: `Yakult Ace 轻糖` },
+        logName: `Yakult Ace Light`,
+        sub: `80ml`,
+        kcal: 45,
+        sugarG: 5,
+        proteinG: 1.0,
+        kcalNote: `45 kcal`,
+        sugarNote: `5 g`,
+        proteinNote: `1.0 g`,
+        svgKey: `yakultAceLight`
+      },
+      {
+        letter: `B`,
+        name: { en: `Yakult Ace`, zh: `Yakult Ace 原味` },
+        logName: `Yakult Ace`,
+        sub: `80ml`,
+        kcal: 48,
+        sugarG: 11.2,
+        proteinG: 1.0,
+        kcalNote: `48 kcal`,
+        sugarNote: `11.2 g`,
+        proteinNote: `1.0 g`,
+        svgKey: `yakultAce`
+      }
+    ]
+  },
+  {
+    id: `lactel-yogurt`,
+    category: { en: `Yogurt`, zh: `酸奶` },
+    shortLabel: { en: `Yogurt`, zh: `酸奶` },
+    question: {
+      en: `Which yogurt is better?`,
+      zh: `哪一杯酸奶更健康？`
+    },
+    correctIndex: 1,
+    options: [
+      {
+        letter: `A`,
+        name: { en: `Lactel Mixed Berries`, zh: `Lactel 莓果酸奶` },
+        logName: `Lactel Mixed Berries`,
+        sub: `100ml`,
+        kcal: 59.6,
+        sugarG: 9.1,
+        proteinG: 2.2,
+        kcalNote: `59.6 kcal`,
+        sugarNote: `9.1 g`,
+        proteinNote: `2.2 g`,
+        svgKey: `lactelMixedBerries`
+      },
+      {
+        letter: `B`,
+        name: { en: `Lactel Natural Yogurt`, zh: `Lactel 原味酸奶` },
+        logName: `Lactel Natural Yogurt`,
+        sub: `100ml`,
+        kcal: 56,
+        sugarG: 5.2,
+        proteinG: 4.0,
+        kcalNote: `56 kcal`,
+        sugarNote: `5.2 g`,
+        proteinNote: `4.0 g`,
+        svgKey: `lactelNaturalSet`
+      }
+    ]
+  },
+  {
+    id: `green-tea`,
+    category: { en: `Green Tea`, zh: `绿茶` },
+    shortLabel: { en: `Tea`, zh: `绿茶` },
+    question: {
+      en: `Which tea has less sugar?`,
+      zh: `哪一瓶绿茶糖更少？`
+    },
+    correctIndex: 0,
+    options: [
+      {
+        letter: `A`,
+        name: { en: `Pokka Green Tea No Sugar`, zh: `Pokka 无糖绿茶` },
+        logName: `Pokka Green Tea No Sugar`,
+        sub: `300ml`,
+        kcal: 0,
+        sugarG: 0,
+        proteinG: 0,
+        kcalNote: `0 kcal`,
+        sugarNote: `0 g`,
+        proteinNote: `0 g`,
+        svgKey: `pokkaGreenTea`
+      },
+      {
+        letter: `B`,
+        name: { en: `Yeo's Green Tea`, zh: `Yeo's 绿茶` },
+        logName: `Yeo's Green Tea`,
+        sub: `300ml`,
+        kcal: 60,
+        sugarG: 15,
+        proteinG: 0,
+        kcalNote: `60 kcal`,
+        sugarNote: `15 g`,
+        proteinNote: `0 g`,
+        svgKey: `yeosGreenTea`
+      }
+    ]
+  },
+  {
+    id: `coconut-hydration`,
+    category: { en: `Coconut`, zh: `椰子水` },
+    shortLabel: { en: `Coconut`, zh: `椰子水` },
+    question: {
+      en: `Which coconut drink is better?`,
+      zh: `哪一杯椰子水更好？`
+    },
+    correctIndex: 0,
+    options: [
+      {
+        letter: `A`,
+        name: { en: `Fresh Coconut Water`, zh: `新鲜椰子水` },
+        logName: `Fresh Coconut Water`,
+        sub: `100ml`,
+        kcal: 19,
+        sugarG: 2.6,
+        proteinG: 0.7,
+        kcalNote: `19 kcal`,
+        sugarNote: `2.6 g`,
+        proteinNote: `0.7 g`,
+        svgKey: `freshCoconut`
+      },
+      {
+        letter: `B`,
+        name: { en: `Karta Coconut Water`, zh: `Karta 椰子水` },
+        logName: `Karta Coconut Water`,
+        sub: `100ml`,
+        kcal: 24,
+        sugarG: 4.1,
+        proteinG: 0,
+        kcalNote: `24 kcal`,
+        sugarNote: `4.1 g`,
+        proteinNote: `0 g`,
+        svgKey: `kartaCoconut`
+      }
+    ]
+  },
+  {
+    id: `vsoy-multigrain`,
+    category: { en: `Soya Milk`, zh: `豆奶` },
+    shortLabel: { en: `V-Soy`, zh: `豆奶` },
+    question: {
+      en: `Which soya milk is better?`,
+      zh: `哪一盒豆奶更健康？`
+    },
+    correctIndex: 1,
+    options: [
+      {
+        letter: `A`,
+        name: { en: `V-Soy Multi-Grain`, zh: `V-Soy 谷物豆奶` },
+        logName: `V-Soy Multi-Grain`,
+        sub: `200ml`,
+        kcal: 122,
+        sugarG: 8.8,
+        proteinG: 5.2,
+        kcalNote: `122 kcal`,
+        sugarNote: `8.8 g`,
+        proteinNote: `5.2 g`,
+        svgKey: `vsoyMultiGrain`
+      },
+      {
+        letter: `B`,
+        name: { en: `V-Soy No Sugar Added`, zh: `V-Soy 无加糖豆奶` },
+        logName: `V-Soy No Sugar Added`,
+        sub: `200ml`,
+        kcal: 94,
+        sugarG: 1.6,
+        proteinG: 5.6,
+        kcalNote: `94 kcal`,
+        sugarNote: `1.6 g`,
+        proteinNote: `5.6 g`,
+        svgKey: `vsoyNoSugar`
+      }
+    ]
+  },
+  {
+    id: `daily-milk`,
+    category: { en: `Milk`, zh: `牛奶` },
+    shortLabel: { en: `Milk`, zh: `牛奶` },
+    question: {
+      en: `Which milk makes you strong?`,
+      zh: `哪一种奶让我们更强壮？`
+    },
+    correctIndex: 0,
+    options: [
+      {
+        letter: `A`,
+        name: { en: `Farm Fresh Milk`, zh: `Farm Fresh 鲜奶` },
+        logName: `Farm Fresh Milk`,
+        sub: `100ml`,
+        kcal: 65,
+        sugarG: 4.3,
+        proteinG: 3.4,
+        kcalNote: `65 kcal`,
+        sugarNote: `4.3 g`,
+        proteinNote: `3.4 g`,
+        svgKey: `farmFreshMilk`
+      },
+      {
+        letter: `B`,
+        name: { en: `Oatside Oat Milk`, zh: `Oatside 燕麦奶` },
+        logName: `Oatside Oat Milk`,
+        sub: `100ml`,
+        kcal: 65,
+        sugarG: 2.8,
+        proteinG: 0.7,
+        kcalNote: `65 kcal`,
+        sugarNote: `2.8 g`,
+        proteinNote: `0.7 g`,
+        svgKey: `oatsideOriginal`
+      }
+    ]
+  }
+];
+
+let currentLang = `en`;
+let activeScreenId = `screen-start`;
+let currentQuestionIndex = 0;
+let selectedOptionIndex = null;
+let lastAnsweredCorrect = null;
+let score = 0;
+let questionResults = [];
+let hasSentResults = false;
+let audioCtx = null;
+let isAdminUnlocked = false;
+let lockoutTimerId = null;
+
+let persistedState = {
+  bestScore: 0,
+  totalRuns: 0,
+  webAppUrl: ``,
+  sheetsRows: [],
+  adminPinSalt: ``,
+  adminPinHash: ``,
+  pinFailedAttempts: 0,
+  pinLockoutUntil: 0
+};
+
+/* Helpers */
+function t(key) {
+  const dict = UI_TEXT[currentLang] || UI_TEXT.en;
+  return dict[key] !== undefined ? dict[key] : UI_TEXT.en[key] || ``;
+}
+function tObj(obj) {
+  if (!obj || typeof obj !== `object`) return String(obj || ``);
+  return obj[currentLang] || obj.en || ``;
+}
+function escapeHtml(str) {
+  return String(str === undefined || str === null ? `` : str)
+    .replace(/&/g, `&amp;`)
+    .replace(/</g, `&lt;`)
+    .replace(/>/g, `&gt;`)
+    .replace(/"/g, `&quot;`)
+    .replace(/'/g, `&#39;`);
+}
+function sanitizeRecordField(val, maxLen) {
+  const limit = maxLen || 120;
+  const cleaned = String(val === undefined || val === null ? `` : val)
+    .replace(/[\u0000-\u001F\u007F]/g, ` `)
+    .trim();
+  return cleaned.slice(0, limit);
+}
+function sanitizeLoggedRow(raw) {
+  if (!raw || typeof raw !== `object`) return null;
+  const scoreNum = Number(raw.Score);
+  const totalNum = Number(raw.Total);
+  return {
+    Time_Stamp: sanitizeRecordField(raw.Time_Stamp, 40),
+    Q1: sanitizeRecordField(raw.Q1, 100),
+    Q2: sanitizeRecordField(raw.Q2, 100),
+    Q3: sanitizeRecordField(raw.Q3, 100),
+    Q4: sanitizeRecordField(raw.Q4, 100),
+    Q5: sanitizeRecordField(raw.Q5, 100),
+    Q6: sanitizeRecordField(raw.Q6, 100),
+    Score: Number.isFinite(scoreNum) ? Math.max(0, Math.min(6, Math.round(scoreNum))) : 0,
+    Total: Number.isFinite(totalNum) ? Math.max(1, Math.min(6, Math.round(totalNum))) : 6,
+    Accuracy: sanitizeRecordField(raw.Accuracy, 12)
+  };
+}
+function handleDrinkImgError(imgEl) {
+  if (!imgEl || imgEl.dataset.fallbackApplied === `true`) return;
+  imgEl.dataset.fallbackApplied = `true`;
+  const slotKey = imgEl.getAttribute(`data-slot-key`) || ``;
+  const fallbackSvg = CHOICE_SVGS[slotKey] || FALLBACK_DRINK_SVG;
+  const slotContainer = imgEl.parentElement;
+  if (slotContainer) {
+    slotContainer.innerHTML = fallbackSvg;
+  }
+}
+function renderDrinkSlotHtml(slotKey, decorativeOnly) {
+  const slot = DRINK_IMAGE_SLOTS[slotKey];
+  if (!slot) return ``;
+  const ariaAttr = decorativeOnly ? ` aria-hidden="true"` : ``;
+  const customSrc = typeof slot.customImageSrc === `string` ? slot.customImageSrc.trim() : ``;
+  const fallbackSvg = CHOICE_SVGS[slotKey] || FALLBACK_DRINK_SVG;
+  if (customSrc.length > 0) {
+    return `<div class="drink-pic-slot" data-drink-slot="${escapeHtml(slot.slotFilename)}"${ariaAttr}>` +
+      `<img class="drink-slot-img" src="${escapeHtml(customSrc)}" alt="${escapeHtml(slot.label)}" data-slot-key="${escapeHtml(slotKey)}" onerror="handleDrinkImgError(this)">` +
+      `</div>`;
+  }
+  return `<div class="drink-pic-slot" data-drink-slot="${escapeHtml(slot.slotFilename)}"${ariaAttr}>` +
+    `${fallbackSvg}` +
+    `</div>`;
+}
+
+/* Sound effects */
+function getAudioContext() {
+  try {
+    if (!audioCtx) {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return null;
+      audioCtx = new Ctx();
+    }
+    if (audioCtx.state === `suspended`) audioCtx.resume();
+    return audioCtx;
+  } catch (e) {
+    return null;
+  }
+}
+function playClickSound() {
+  const ctx = getAudioContext();
+  if (!ctx) return;
+  try {
+    const now = ctx.currentTime;
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = `triangle`;
+    osc.frequency.setValueAtTime(620, now);
+    osc.frequency.exponentialRampToValueAtTime(920, now + 0.06);
+    gain.gain.setValueAtTime(0.12, now);
+    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start(now);
+    osc.stop(now + 0.08);
+  } catch (e) { /* safe fallback */ }
+}
+function playCorrectChime() {
+  const ctx = getAudioContext();
+  if (!ctx) return;
+  try {
+    const notes = [523.25, 659.25, 783.99, 1046.5];
+    const now = ctx.currentTime;
+    notes.forEach(function(freq, i) {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = `sine`;
+      const start = now + i * 0.07;
+      osc.frequency.setValueAtTime(freq, start);
+      gain.gain.setValueAtTime(0.001, start);
+      gain.gain.linearRampToValueAtTime(0.14, start + 0.015);
+      gain.gain.exponentialRampToValueAtTime(0.001, start + 0.24);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(start);
+      osc.stop(start + 0.25);
+    });
+  } catch (e) { /* safe fallback */ }
+}
+function playWrongBuzzer() {
+  const ctx = getAudioContext();
+  if (!ctx) return;
+  try {
+    const now = ctx.currentTime;
+    const freqs = [280, 220];
+    freqs.forEach(function(freq, i) {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = `triangle`;
+      const start = now + i * 0.13;
+      osc.frequency.setValueAtTime(freq, start);
+      gain.gain.setValueAtTime(0.09, start);
+      gain.gain.exponentialRampToValueAtTime(0.001, start + 0.16);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(start);
+      osc.stop(start + 0.18);
+    });
+  } catch (e) { /* safe fallback */ }
+}
+function playFanfare() {
+  const ctx = getAudioContext();
+  if (!ctx) return;
+  try {
+    const seq = [
+      { f: 523.25, t: 0, d: 0.12 },
+      { f: 659.25, t: 0.11, d: 0.12 },
+      { f: 783.99, t: 0.22, d: 0.12 },
+      { f: 1046.5, t: 0.34, d: 0.22 },
+      { f: 783.99, t: 0.52, d: 0.1 },
+      { f: 1046.5, t: 0.63, d: 0.35 }
+    ];
+    const now = ctx.currentTime;
+    seq.forEach(function(n) {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = `triangle`;
+      const start = now + n.t;
+      osc.frequency.setValueAtTime(n.f, start);
+      gain.gain.setValueAtTime(0.001, start);
+      gain.gain.linearRampToValueAtTime(0.14, start + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, start + n.d);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(start);
+      osc.stop(start + n.d + 0.02);
+    });
+  } catch (e) { /* safe fallback */ }
+}
+
+/* Bilingual Switching */
+function applyLanguageToDom() {
+  const isZh = currentLang === `zh`;
+  document.documentElement.lang = isZh ? `zh-Hans` : `en`;
+  document.documentElement.classList.toggle(`is-zh`, isZh);
+  const enBtn = document.getElementById(`lang-btn-en`);
+  const zhBtn = document.getElementById(`lang-btn-zh`);
+  if (enBtn) {
+    enBtn.classList.toggle(`is-active`, !isZh);
+    enBtn.setAttribute(`aria-pressed`, String(!isZh));
+  }
+  if (zhBtn) {
+    zhBtn.classList.toggle(`is-active`, isZh);
+    zhBtn.setAttribute(`aria-pressed`, String(isZh));
+  }
+  const topBrand = document.getElementById(`top-brand-text`);
+  if (topBrand) topBrand.textContent = t(`topBrand`);
+  const homeLbl = document.getElementById(`home-btn-label`);
+  if (homeLbl) homeLbl.textContent = t(`home`);
+
+  /* Start screen */
+  const startHeading = document.getElementById(`start-heading`);
+  if (startHeading) startHeading.innerHTML = t(`startTitleHtml`);
+  const startSub = document.getElementById(`start-subtitle`);
+  if (startSub) startSub.textContent = t(`startSubtitle`);
+  const startBtnText = document.getElementById(`start-btn-text`);
+  if (startBtnText) startBtnText.textContent = t(`startBtn`);
+
+  /* Learn screen */
+  const learnHeading = document.getElementById(`learn-heading`);
+  if (learnHeading) learnHeading.innerHTML = t(`learnTitleHtml`);
+  const learnSub = document.getElementById(`learn-subtitle`);
+  if (learnSub) learnSub.textContent = t(`learnSubtitle`);
+  const lsTitle = document.getElementById(`learn-sugar-title`);
+  const lsDesc = document.getElementById(`learn-sugar-desc`);
+  const lsGoal = document.getElementById(`learn-sugar-goal`);
+  if (lsTitle) lsTitle.textContent = t(`sugarTitle`);
+  if (lsDesc) lsDesc.textContent = t(`sugarDesc`);
+  if (lsGoal) lsGoal.textContent = t(`sugarGoal`);
+  const lpTitle = document.getElementById(`learn-protein-title`);
+  const lpDesc = document.getElementById(`learn-protein-desc`);
+  const lpGoal = document.getElementById(`learn-protein-goal`);
+  if (lpTitle) lpTitle.textContent = t(`proteinTitle`);
+  if (lpDesc) lpDesc.textContent = t(`proteinDesc`);
+  if (lpGoal) lpGoal.textContent = t(`proteinGoal`);
+  const lcTitle = document.getElementById(`learn-cal-title`);
+  const lcDesc = document.getElementById(`learn-cal-desc`);
+  const lcGoal = document.getElementById(`learn-cal-goal`);
+  if (lcTitle) lcTitle.textContent = t(`calTitle`);
+  if (lcDesc) lcDesc.textContent = t(`calDesc`);
+  if (lcGoal) lcGoal.textContent = t(`calGoal`);
+  const learnPlayText = document.getElementById(`learn-play-text`);
+  if (learnPlayText) learnPlayText.textContent = t(`learnPlayBtn`);
+
+  /* Modal headers */
+  const mSugar = document.getElementById(`modal-sugar-title`);
+  const mSugarGoal = document.getElementById(`sugar-unit-label`);
+  const mProt = document.getElementById(`modal-protein-title`);
+  const mProtGoal = document.getElementById(`protein-unit-label`);
+  const mCal = document.getElementById(`modal-cal-title`);
+  const mCalGoal = document.getElementById(`comparison-unit-label`);
+  if (mSugar) mSugar.textContent = t(`sugarTitle`);
+  if (mSugarGoal) mSugarGoal.textContent = t(`modalSugarGoal`);
+  if (mProt) mProt.textContent = t(`proteinTitle`);
+  if (mProtGoal) mProtGoal.textContent = t(`modalProteinGoal`);
+  if (mCal) mCal.textContent = t(`calTitle`);
+  if (mCalGoal) mCalGoal.textContent = t(`modalCalGoal`);
+
+  /* Summary static labels */
+  const wellDone = document.getElementById(`well-done-heading`);
+  if (wellDone) wellDone.innerHTML = t(`summaryTitleHtml`);
+  const playAgainTxt = document.getElementById(`play-again-text`);
+  if (playAgainTxt) playAgainTxt.textContent = t(`playAgainBtn`);
+
+  /* Re-render active dynamic views */
+  if (activeScreenId === `screen-quiz`) {
+    const prevSelected = selectedOptionIndex;
+    renderQuestion();
+    if (prevSelected !== null) {
+      selectOptionSilent(prevSelected);
+    }
+    const modal = document.getElementById(`feedback-modal-backdrop`);
+    if (modal && modal.classList.contains(`is-open`) && lastAnsweredCorrect !== null) {
+      const q = QUIZ_DATA[currentQuestionIndex];
+      if (q) populateFeedbackModal(q, lastAnsweredCorrect);
+    }
+  } else if (activeScreenId === `screen-summary`) {
+    renderSummaryContent();
+  }
+}
+function setLanguage(lang) {
+  if (lang !== `en` && lang !== `zh`) return;
+  playClickSound();
+  currentLang = lang;
+  applyLanguageToDom();
+}
+
+/* Navigation & Screens */
+function showScreen(screenId) {
+  activeScreenId = screenId;
+  const screens = [`screen-start`, `screen-learn`, `screen-quiz`, `screen-summary`];
+  screens.forEach(function(id) {
+    const el = document.getElementById(id);
+    if (el) {
+      if (id === screenId) el.classList.add(`is-active`);
+      else el.classList.remove(`is-active`);
+    }
+  });
+  const brandChip = document.getElementById(`top-brand-chip`);
+  const homeBtn = document.getElementById(`home-nav-btn`);
+  const isHome = screenId === `screen-start`;
+  if (brandChip) brandChip.hidden = !isHome;
+  if (homeBtn) homeBtn.hidden = isHome;
+}
+function goHome() {
+  playClickSound();
+  const backdrop = document.getElementById(`feedback-modal-backdrop`);
+  if (backdrop) backdrop.classList.remove(`is-open`);
+  showScreen(`screen-start`);
+}
+function openLearnScreen() {
+  playClickSound();
+  showScreen(`screen-learn`);
+}
+function startQuiz() {
+  playClickSound();
+  currentQuestionIndex = 0;
+  selectedOptionIndex = null;
+  lastAnsweredCorrect = null;
+  score = 0;
+  questionResults = [];
+  hasSentResults = false;
+  renderQuestion();
+  showScreen(`screen-quiz`);
+}
+function updateLiveScorePill() {
+  const scorePill = document.getElementById(`live-score-pill`);
+  if (!scorePill) return;
+  scorePill.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> ${score} / ${QUIZ_DATA.length}`;
+}
+function renderQuestion() {
+  const q = QUIZ_DATA[currentQuestionIndex];
+  if (!q) return;
+  selectedOptionIndex = null;
+  const counterBadge = document.getElementById(`question-counter-badge`);
+  if (counterBadge) counterBadge.textContent = `${currentQuestionIndex + 1} / ${QUIZ_DATA.length}`;
+  updateLiveScorePill();
+  const catLabel = document.getElementById(`quiz-category-label`);
+  if (catLabel) catLabel.textContent = tObj(q.category);
+  const qTitle = document.getElementById(`quiz-question-title`);
+  if (qTitle) qTitle.textContent = tObj(q.question);
+  for (let i = 0; i < QUIZ_DATA.length; i++) {
+    const seg = document.getElementById(`seg-${i}`);
+    if (!seg) continue;
+    seg.className = `progress-seg`;
+    if (i < questionResults.length) {
+      seg.classList.add(questionResults[i].isCorrect ? `is-correct` : `is-wrong`);
+    } else if (i === currentQuestionIndex) {
+      seg.classList.add(`is-current`);
+    }
+  }
+  const optionsList = document.getElementById(`options-list`);
+  if (optionsList) {
+    optionsList.innerHTML = q.options.map(function(opt, idx) {
+      const slotArt = renderDrinkSlotHtml(opt.svgKey, true);
+      return `<button type="button" class="choice-card" id="opt-btn-${idx}" role="radio" aria-checked="false" onclick="selectOption(${idx})">` +
+        `<div class="choice-top-row">` +
+          `<span class="choice-badge">${escapeHtml(opt.letter)}</span>` +
+          `<span class="choice-picked-chip">${CHECK_SVG} ${escapeHtml(t(`pickedChip`))}</span>` +
+        `</div>` +
+        `<div class="choice-art-stage" aria-hidden="true">${slotArt}</div>` +
+        `<div class="choice-info">` +
+          `<span class="choice-title">${escapeHtml(tObj(opt.name))}</span>` +
+          `<span class="choice-sub">${escapeHtml(opt.sub)}</span>` +
+        `</div>` +
+      `</button>`;
+    }).join(``);
+  }
+  const submitBtn = document.getElementById(`submit-answer-btn`);
+  if (submitBtn) {
+    submitBtn.disabled = true;
+    submitBtn.textContent = t(`tapDrinkFirst`);
+  }
+}
+function selectOptionSilent(index) {
+  selectedOptionIndex = index;
+  const q = QUIZ_DATA[currentQuestionIndex];
+  if (!q) return;
+  q.options.forEach(function(_, idx) {
+    const btn = document.getElementById(`opt-btn-${idx}`);
+    if (!btn) return;
+    const active = idx === index;
+    btn.classList.toggle(`is-selected`, active);
+    btn.setAttribute(`aria-checked`, active ? `true` : `false`);
+  });
+  const submitBtn = document.getElementById(`submit-answer-btn`);
+  if (submitBtn) {
+    submitBtn.disabled = false;
+    submitBtn.innerHTML = `${CHECK_SVG} ${escapeHtml(t(`checkPickBtn`))}`;
+  }
+}
+function selectOption(index) {
+  playClickSound();
+  selectOptionSilent(index);
+}
+function submitAnswer() {
+  if (selectedOptionIndex === null) return;
+  const q = QUIZ_DATA[currentQuestionIndex];
+  if (!q) return;
+  const isCorrect = selectedOptionIndex === q.correctIndex;
+  lastAnsweredCorrect = isCorrect;
+  if (isCorrect) {
+    score += 1;
+    playCorrectChime();
+  } else {
+    playWrongBuzzer();
+  }
+  const pickedOpt = q.options[selectedOptionIndex];
+  questionResults.push({
+    questionIndex: currentQuestionIndex,
+    isCorrect: isCorrect,
+    answerSvgKey: q.options[q.correctIndex].svgKey,
+    picked: sanitizeRecordField(`${pickedOpt.letter}) ${pickedOpt.logName} (${isCorrect ? 'Correct' : 'Wrong'})`, 100)
+  });
+  const seg = document.getElementById(`seg-${currentQuestionIndex}`);
+  if (seg) seg.className = `progress-seg ${isCorrect ? `is-correct` : `is-wrong`}`;
+  updateLiveScorePill();
+  openFeedbackModal(q, isCorrect);
+}
+
+/* Simplified One-Screen Pop-up Modal */
+function renderMetricBars(zoneId, containerId, q, metricKey, valueFormatter, direction) {
+  const zoneEl = document.getElementById(zoneId);
+  const container = document.getElementById(containerId);
+  if (!container) return;
+  const v0 = Number(q.options[0][metricKey]) || 0;
+  const v1 = Number(q.options[1][metricKey]) || 0;
+
+  /* Simplify & dim when both drinks are 0 (e.g. Green Tea Protein = 0 g) */
+  if (v0 === 0 && v1 === 0) {
+    if (zoneEl) zoneEl.classList.add(`is-dimmed`);
+    container.innerHTML = `<div class="metric-zero-note">${escapeHtml(t(`bothZeroSame`))}</div>`;
+    return;
+  }
+  if (zoneEl) zoneEl.classList.remove(`is-dimmed`);
+  const maxVal = Math.max(v0, v1, 1);
+  const minVal = Math.min(v0, v1);
+  const highVal = Math.max(v0, v1);
+
+  container.innerHTML = q.options.map(function(opt, idx) {
+    const isRight = idx === q.correctIndex;
+    const val = Number(opt[metricKey]) || 0;
+    let tierClass = `is-healthy`;
+    if (val === 0) {
+      tierClass = direction === `lowerBetter` ? `is-healthy is-zero` : `is-neutral is-zero`;
+    } else if (v0 === v1) {
+      tierClass = `is-neutral`;
+    } else if (direction === `higherBetter`) {
+      tierClass = val >= highVal ? `is-healthy` : `is-neutral`;
+    } else {
+      if (val <= minVal) tierClass = `is-healthy`;
+      else if (minVal === 0 || val >= Math.max(minVal, 0.1) * 1.45) tierClass = `is-high`;
+      else tierClass = `is-moderate`;
+    }
+    const pct = val > 0 ? Math.max(12, Math.round((val / maxVal) * 100)) : 0;
+    const miniSlotHtml = renderDrinkSlotHtml(opt.svgKey, true);
+    const winChip = isRight ? `<span class="faceoff-crown-badge is-win" aria-label="Better">${CHECK_SVG}</span>` : ``;
+    return `<div class="bar-row ${isRight ? 'is-winner-row' : ''}">` +
+      `<div class="bar-label-line">` +
+        `<span class="bar-drink-identity"><span class="bar-mini-svg" aria-hidden="true">${miniSlotHtml}</span>${winChip}</span>` +
+        `<span class="bar-val">${escapeHtml(valueFormatter(opt))}</span>` +
+      `</div>` +
+      `<div class="lollipop-track"><div class="lollipop-fill ${tierClass}" style="width: ${pct}%;"></div></div>` +
+    `</div>`;
+  }).join(``);
+}
+function renderPictorialFaceoff(q) {
+  const stage = document.getElementById(`pictorial-faceoff-stage`);
+  if (!stage) return;
+  stage.innerHTML = q.options.map(function(opt, idx) {
+    const isWin = idx === q.correctIndex;
+    const isPicked = idx === selectedOptionIndex;
+    const slotArt = renderDrinkSlotHtml(opt.svgKey, true);
+    const statusBadge = isWin
+      ? `<span class="faceoff-crown-badge is-win">${CROWN_SVG} ${escapeHtml(t(`betterBadge`))}</span>`
+      : ``;
+    const pickedBadge = isPicked
+      ? `<span class="faceoff-picked-badge">${CHECK_SVG} ${escapeHtml(t(`youBadge`))}</span>`
+      : ``;
+    return `<div class="faceoff-card ${isWin ? 'is-winner' : 'is-other'}">` +
+      `<div class="faceoff-status-row">${statusBadge}${pickedBadge}</div>` +
+      `<div class="faceoff-svg-wrap" aria-hidden="true">${slotArt}</div>` +
+      `<div class="faceoff-drink-name">${escapeHtml(tObj(opt.name))}</div>` +
+    `</div>`;
+  }).join(``);
+}
+function populateFeedbackModal(q, isCorrect) {
+  const badge = document.getElementById(`feedback-header-badge`);
+  const faceIcon = document.getElementById(`feedback-face-icon`);
+  const headerText = document.getElementById(`feedback-header-text`);
+  const pointsTag = document.getElementById(`feedback-points-tag`);
+  if (badge) badge.className = `verdict-pill ${isCorrect ? `is-correct` : `is-wrong`}`;
+  if (faceIcon) faceIcon.innerHTML = isCorrect ? SMILEY_HAPPY_SVG : SMILEY_TRY_SVG;
+  if (headerText) headerText.textContent = isCorrect ? t(`correctTitle`) : t(`wrongTitle`);
+  if (pointsTag) {
+    pointsTag.innerHTML = isCorrect
+      ? `<svg width="16" height="16" viewBox="0 0 24 24" fill="var(--drink-gold)" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> ${escapeHtml(t(`starEarned`))}`
+      : `${CROWN_SVG} ${escapeHtml(t(`lookBadge`))}`;
+  }
+  renderPictorialFaceoff(q);
+  renderMetricBars(`zone-sugar`, `sugar-bars-container`, q, `sugarG`, function(opt) { return opt.sugarNote; }, `lowerBetter`);
+  renderMetricBars(`zone-protein`, `protein-bars-container`, q, `proteinG`, function(opt) { return opt.proteinNote; }, `higherBetter`);
+  renderMetricBars(`zone-calories`, `calorie-bars-container`, q, `kcal`, function(opt) { return opt.kcalNote; }, `lowerBetter`);
+  const nextBtn = document.getElementById(`next-question-btn`);
+  if (nextBtn) {
+    const isLast = currentQuestionIndex >= QUIZ_DATA.length - 1;
+    nextBtn.textContent = isLast ? t(`seeStarsBtn`) : t(`nextDrinkBtn`);
+  }
+}
+function openFeedbackModal(q, isCorrect) {
+  populateFeedbackModal(q, isCorrect);
+  const backdrop = document.getElementById(`feedback-modal-backdrop`);
+  if (backdrop) {
+    backdrop.classList.add(`is-open`);
+    backdrop.scrollTop = 0;
+    const modalBody = backdrop.querySelector(`.feedback-modal`);
+    if (modalBody) modalBody.scrollTop = 0;
+  }
+}
+function nextQuestion() {
+  playClickSound();
+  const backdrop = document.getElementById(`feedback-modal-backdrop`);
+  if (backdrop) backdrop.classList.remove(`is-open`);
+  lastAnsweredCorrect = null;
+  if (currentQuestionIndex < QUIZ_DATA.length - 1) {
+    currentQuestionIndex += 1;
+    renderQuestion();
+  } else {
+    showSummaryScreen();
+  }
+}
+
+/* Google Sheets & Local Persistence */
+function buildSheetPayload(total, pct) {
+  return sanitizeLoggedRow({
+    Time_Stamp: new Date().toISOString(),
+    Q1: questionResults[0] ? questionResults[0].picked : ``,
+    Q2: questionResults[1] ? questionResults[1].picked : ``,
+    Q3: questionResults[2] ? questionResults[2].picked : ``,
+    Q4: questionResults[3] ? questionResults[3].picked : ``,
+    Q5: questionResults[4] ? questionResults[4].picked : ``,
+    Q6: questionResults[5] ? questionResults[5].picked : ``,
+    Score: score,
+    Total: total,
+    Accuracy: `${pct}%`
+  });
+}
+function sendResultsToSheet() {
+  if (hasSentResults) return;
+  const customUrl = (persistedState.webAppUrl || ``).trim();
+  const targetUrl = customUrl || DEFAULT_WEB_APP_URL;
+  if (!targetUrl) return;
+  hasSentResults = true;
+  const total = QUIZ_DATA.length;
+  const payload = {
+    sheetName: `Find Out The Healthy Drink`,
+    q1: questionResults[0] ? questionResults[0].picked : ``,
+    q2: questionResults[1] ? questionResults[1].picked : ``,
+    q3: questionResults[2] ? questionResults[2].picked : ``,
+    q4: questionResults[3] ? questionResults[3].picked : ``,
+    q5: questionResults[4] ? questionResults[4].picked : ``,
+    q6: questionResults[5] ? questionResults[5].picked : ``,
+    score: score,
+    total: total,
+    accuracy: Math.round((score / total) * 100) + `%`
+  };
+  try {
+    fetch(targetUrl, {
+      method: `POST`,
+      headers: { 'Content-Type': `text/plain` },
+      body: JSON.stringify(payload)
+    }).catch(function() { /* silent background logging */ });
+  } catch (e) { /* silent background logging */ }
+}
+function renderSummaryContent() {
+  const total = QUIZ_DATA.length;
+  const pct = Math.round((score / total) * 100);
+  const starsShelf = document.getElementById(`summary-stars-shelf`);
+  if (starsShelf) {
+    let shelfHtml = ``;
+    for (let i = 0; i < total; i++) {
+      const earned = i < score;
+      shelfHtml += `<span class="shelf-star ${earned ? 'is-earned' : ''}">${STAR_SVG_HTML}</span>`;
+    }
+    starsShelf.innerHTML = shelfHtml;
+  }
+  const finalScoreEl = document.getElementById(`final-score-text`);
+  if (finalScoreEl) finalScoreEl.textContent = `${score} / ${total} ${t(`starsLabel`)}`;
+  const accBadgeEl = document.getElementById(`final-accuracy-badge`);
+  if (accBadgeEl) accBadgeEl.textContent = `${pct}%`;
+  const barFillEl = document.getElementById(`accuracy-bar-fill`);
+  if (barFillEl) barFillEl.style.width = `${pct}%`;
+  const progBarEl = document.getElementById(`accuracy-progressbar`);
+  if (progBarEl) progBarEl.setAttribute(`aria-valuenow`, String(pct));
+  const rankEl = document.getElementById(`summary-rank-text`);
+  if (rankEl) {
+    if (score >= 5) rankEl.textContent = t(`rankSuper`);
+    else if (score >= 3) rankEl.textContent = t(`rankGreat`);
+    else rankEl.textContent = t(`rankGood`);
+  }
+  const breakdownGrid = document.getElementById(`summary-breakdown-grid`);
+  if (breakdownGrid) {
+    breakdownGrid.innerHTML = questionResults.map(function(res, i) {
+      const q = QUIZ_DATA[res.questionIndex] || QUIZ_DATA[i];
+      const catText = q ? tObj(q.shortLabel) : ``;
+      const ansText = q ? tObj(q.options[q.correctIndex].name) : ``;
+      const miniSlotHtml = renderDrinkSlotHtml(res.answerSvgKey, true);
+      const statusHtml = res.isCorrect
+        ? `${CHECK_SVG} ${escapeHtml(t(`statusHit`))}`
+        : `${RETRY_SVG} ${escapeHtml(t(`statusMiss`))}`;
+      return `<div class="breakdown-item ${res.isCorrect ? 'is-hit' : 'is-miss'}">` +
+        `<div class="breakdown-left">` +
+          `<span class="breakdown-mini-pic" aria-hidden="true">${miniSlotHtml}</span>` +
+          `<div class="breakdown-text-col">` +
+            `<span class="breakdown-q">${i + 1}. ${escapeHtml(catText)}</span>` +
+            `<span class="breakdown-drink">${escapeHtml(ansText)}</span>` +
+          `</div>` +
+        `</div>` +
+        `<span class="breakdown-status">${statusHtml}</span>` +
+      `</div>`;
+    }).join(``);
+  }
+}
+async function showSummaryScreen() {
+  showScreen(`screen-summary`);
+  playFanfare();
+  renderSummaryContent();
+  const total = QUIZ_DATA.length;
+  const pct = Math.round((score / total) * 100);
+  persistedState.totalRuns = (persistedState.totalRuns || 0) + 1;
+  if (score > (persistedState.bestScore || 0)) persistedState.bestScore = score;
+  await logQuizRunLocally(buildSheetPayload(total, pct));
+  sendResultsToSheet();
+}
+async function logQuizRunLocally(payload) {
+  if (!payload) return;
+  if (!Array.isArray(persistedState.sheetsRows)) persistedState.sheetsRows = [];
+  persistedState.sheetsRows.push(payload);
+  if (persistedState.sheetsRows.length > 100) persistedState.sheetsRows = persistedState.sheetsRows.slice(-100);
+  await saveAppStateSafe();
+  if (isAdminUnlocked) renderAdminTable();
+}
+function playAgain() {
+  playClickSound();
+  showScreen(`screen-start`);
+}
+
+/* Teacher Admin Panel Security & Helpers */
+function generateSaltHex() {
+  const bytes = new Uint8Array(16);
+  if (window.crypto && typeof window.crypto.getRandomValues === `function`) {
+    window.crypto.getRandomValues(bytes);
+  } else {
+    for (let i = 0; i < bytes.length; i++) bytes[i] = Math.floor(Math.random() * 256);
+  }
+  return Array.from(bytes, function(b) { return b.toString(16).padStart(2, `0`); }).join(``);
+}
+function sha256FallbackHex(asciiStr) {
+  const rightRotate = function(value, amount) { return (value >>> amount) | (value << (32 - amount)); };
+  const maxWord = Math.pow(2, 32);
+  const words = [];
+  const asciiBitLength = asciiStr.length * 8;
+  let hash = [];
+  let k = [];
+  let primeCounter = 0;
+  const isComposite = {};
+  for (let candidate = 2; primeCounter < 64; candidate++) {
+    if (!isComposite[candidate]) {
+      for (let i = 0; i < 313; i += candidate) isComposite[i] = candidate;
+      hash[primeCounter] = (Math.pow(candidate, 0.5) * maxWord) | 0;
+      k[primeCounter++] = (Math.pow(candidate, 1 / 3) * maxWord) | 0;
+    }
+  }
+  let msg = asciiStr + `\x80`;
+  while ((msg.length % 64) - 56) msg += `\x00`;
+  for (let i = 0; i < msg.length; i++) {
+    const j = msg.charCodeAt(i);
+    if (j >> 8) return ``;
+    words[i >> 2] |= j << (((3 - i) % 4) * 8);
+  }
+  words[words.length] = (asciiBitLength / maxWord) | 0;
+  words[words.length] = asciiBitLength;
+  for (let j = 0; j < words.length;) {
+    const w = words.slice(j, (j += 16));
+    const oldHash = hash.slice(0);
+    hash = hash.slice(0, 8);
+    for (let i = 0; i < 64; i++) {
+      const w15 = w[i - 15];
+      const w2 = w[i - 2];
+      const a = hash[0];
+      const e = hash[4];
+      const temp1 = hash[7] +
+        (rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25)) +
+        ((e & hash[5]) ^ (~e & hash[6])) +
+        k[i] +
+        (w[i] = i < 16 ? w[i] : (w[i - 16] + (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3)) + w[i - 7] + (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))) | 0);
+      const temp2 = (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22)) + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+      hash = [(temp1 + temp2) | 0].concat(hash);
+      hash[4] = (hash[4] + temp1) | 0;
+    }
+    for (let i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+  }
+  let hexOut = ``;
+  for (let i = 0; i < 8; i++) {
+    for (let j = 3; j + 1; j--) {
+      const b = (hash[i] >> (j * 8)) & 255;
+      hexOut += (b < 16 ? `0` : ``) + b.toString(16);
+    }
+  }
+  return hexOut;
+}
+async function hashPinWithSalt(salt, pin) {
+  const material = `${salt}:${pin}`;
+  try {
+    if (window.crypto && window.crypto.subtle && typeof TextEncoder !== `undefined`) {
+      const encoded = new TextEncoder().encode(material);
+      const digest = await window.crypto.subtle.digest(`SHA-256`, encoded);
+      const bytes = new Uint8Array(digest);
+      return Array.from(bytes, function(b) { return b.toString(16).padStart(2, `0`); }).join(``);
+    }
+  } catch (e) { /* fallback */ }
+  return sha256FallbackHex(material);
+}
+function constantTimeEqualHex(a, b) {
+  if (typeof a !== `string` || typeof b !== `string` || a.length !== b.length || a.length === 0) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return diff === 0;
+}
+function setAdminMsg(elId, text, statusType) {
+  const el = document.getElementById(elId);
+  if (!el) return;
+  el.textContent = text || ``;
+  el.className = `admin-feedback-msg`;
+  if (statusType === `error`) el.classList.add(`is-error`);
+  else if (statusType === `ok`) el.classList.add(`is-ok`);
+}
+function hasConfiguredAdminPin() {
+  return Boolean(
+    typeof persistedState.adminPinSalt === `string` &&
+    persistedState.adminPinSalt.length >= 16 &&
+    typeof persistedState.adminPinHash === `string` &&
+    /^[a-f0-9]{64}$/i.test(persistedState.adminPinHash)
+  );
+}
+function stopLockoutCountdown() {
+  if (lockoutTimerId !== null) {
+    clearInterval(lockoutTimerId);
+    lockoutTimerId = null;
+  }
+}
+function refreshAdminLockGate() {
+  const lockPanel = document.getElementById(`admin-lock-panel`);
+  const unlockedPanel = document.getElementById(`admin-unlocked-panel`);
+  const descEl = document.getElementById(`admin-lock-desc`);
+  const pinLabel = document.getElementById(`admin-pin-label`);
+  const pinInput = document.getElementById(`admin-pin-input`);
+  const confirmGroup = document.getElementById(`admin-pin-confirm-group`);
+  const confirmInput = document.getElementById(`admin-pin-confirm-input`);
+  const unlockBtn = document.getElementById(`admin-unlock-btn`);
+  const urlInput = document.getElementById(`admin-webapp-url`);
+  if (!lockPanel || !unlockedPanel) return;
+  if (isAdminUnlocked) {
+    stopLockoutCountdown();
+    lockPanel.hidden = true;
+    unlockedPanel.hidden = false;
+    if (urlInput) urlInput.value = persistedState.webAppUrl || ``;
+    renderAdminTable();
+    return;
+  }
+  lockPanel.hidden = false;
+  unlockedPanel.hidden = true;
+  const isSetupMode = !hasConfiguredAdminPin();
+  if (confirmGroup) confirmGroup.hidden = !isSetupMode;
+  if (pinLabel) pinLabel.textContent = isSetupMode ? `Create Teacher PIN (4–12 characters)` : `Teacher PIN`;
+  if (descEl) {
+    descEl.textContent = isSetupMode
+      ? `First-time setup: create a Teacher PIN so only teachers can open quiz records.`
+      : `Enter the Teacher PIN to view records, configure Google Sheets sync, or export CSV.`;
+  }
+  if (unlockBtn) unlockBtn.textContent = isSetupMode ? `Save PIN & Unlock` : `Unlock Database`;
+  const remainingMs = (persistedState.pinLockoutUntil || 0) - Date.now();
+  if (remainingMs > 0) {
+    const secs = Math.ceil(remainingMs / 1000);
+    if (pinInput) pinInput.disabled = true;
+    if (confirmInput) confirmInput.disabled = true;
+    if (unlockBtn) unlockBtn.disabled = true;
+    setAdminMsg(`admin-lock-msg`, `Too many wrong tries. Locked for ${secs}s.`, `error`);
+    if (lockoutTimerId === null) {
+      lockoutTimerId = setInterval(function() {
+        const left = (persistedState.pinLockoutUntil || 0) - Date.now();
+        if (left <= 0) {
+          stopLockoutCountdown();
+          refreshAdminLockGate();
+        } else {
+          setAdminMsg(`admin-lock-msg`, `Too many wrong tries. Locked for ${Math.ceil(left / 1000)}s.`, `error`);
+        }
+      }, 1000);
+    }
+  } else {
+    stopLockoutCountdown();
+    if (pinInput) pinInput.disabled = false;
+    if (confirmInput) confirmInput.disabled = false;
+    if (unlockBtn) unlockBtn.disabled = false;
+    setAdminMsg(`admin-lock-msg`, ``, ``);
+  }
+}
+function handlePinKeydown(e) {
+  if (e && e.key === `Enter`) {
+    e.preventDefault();
+    submitAdminPin();
+  }
+}
+async function submitAdminPin() {
+  if ((persistedState.pinLockoutUntil || 0) > Date.now()) {
+    refreshAdminLockGate();
+    return;
+  }
+  const pinInput = document.getElementById(`admin-pin-input`);
+  const confirmInput = document.getElementById(`admin-pin-confirm-input`);
+  if (!pinInput) return;
+  const pinVal = pinInput.value.trim();
+  if (pinVal.length < 4 || pinVal.length > 12) {
+    setAdminMsg(`admin-lock-msg`, `PIN must be 4 to 12 characters.`, `error`);
+    return;
+  }
+  if (!hasConfiguredAdminPin()) {
+    const confirmVal = confirmInput ? confirmInput.value.trim() : ``;
+    if (pinVal !== confirmVal) {
+      setAdminMsg(`admin-lock-msg`, `Both PIN boxes must match.`, `error`);
+      return;
+    }
+    const salt = generateSaltHex();
+    const hash = await hashPinWithSalt(salt, pinVal);
+    persistedState.adminPinSalt = salt;
+    persistedState.adminPinHash = hash;
+    persistedState.pinFailedAttempts = 0;
+    persistedState.pinLockoutUntil = 0;
+    pinInput.value = ``;
+    if (confirmInput) confirmInput.value = ``;
+    await saveAppStateSafe();
+    isAdminUnlocked = true;
+    refreshAdminLockGate();
+    return;
+  }
+  const candidateHash = await hashPinWithSalt(persistedState.adminPinSalt, pinVal);
+  pinInput.value = ``;
+  if (constantTimeEqualHex(candidateHash, persistedState.adminPinHash)) {
+    persistedState.pinFailedAttempts = 0;
+    persistedState.pinLockoutUntil = 0;
+    await saveAppStateSafe();
+    isAdminUnlocked = true;
+    refreshAdminLockGate();
+  } else {
+    persistedState.pinFailedAttempts = (persistedState.pinFailedAttempts || 0) + 1;
+    if (persistedState.pinFailedAttempts >= MAX_PIN_ATTEMPTS) {
+      persistedState.pinLockoutUntil = Date.now() + LOCKOUT_MS;
+      persistedState.pinFailedAttempts = 0;
+      await saveAppStateSafe();
+      refreshAdminLockGate();
+    } else {
+      const left = MAX_PIN_ATTEMPTS - persistedState.pinFailedAttempts;
+      await saveAppStateSafe();
+      setAdminMsg(`admin-lock-msg`, `Incorrect PIN. ${left} attempt${left === 1 ? '' : 's'} left.`, `error`);
+    }
+  }
+}
+async function saveWebAppUrl() {
+  if (!isAdminUnlocked) return;
+  const input = document.getElementById(`admin-webapp-url`);
+  if (!input) return;
+  const rawUrl = input.value.trim();
+  if (rawUrl.length > 0 && !/^https:\/\/[a-z0-9.-]+/i.test(rawUrl)) {
+    setAdminMsg(`admin-url-msg`, `Enter a valid https:// Apps Script URL or leave blank to use the default.`, `error`);
+    return;
+  }
+  persistedState.webAppUrl = rawUrl;
+  await saveAppStateSafe();
+  setAdminMsg(
+    `admin-url-msg`,
+    rawUrl.length > 0 ? `Custom Google Apps Script URL saved.` : `Cleared custom URL; default sheet endpoint active.`,
+    `ok`
+  );
+}
+async function updateAdminPin() {
+  if (!isAdminUnlocked) return;
+  const newPinInput = document.getElementById(`admin-new-pin-input`);
+  if (!newPinInput) return;
+  const nextPin = newPinInput.value.trim();
+  if (nextPin.length < 4 || nextPin.length > 12) {
+    setAdminMsg(`admin-pin-change-msg`, `New PIN must be 4 to 12 characters.`, `error`);
+    return;
+  }
+  const salt = generateSaltHex();
+  const hash = await hashPinWithSalt(salt, nextPin);
+  persistedState.adminPinSalt = salt;
+  persistedState.adminPinHash = hash;
+  newPinInput.value = ``;
+  await saveAppStateSafe();
+  setAdminMsg(`admin-pin-change-msg`, `Teacher PIN updated.`, `ok`);
+}
+function escapeCsvCell(val) {
+  let s = String(val === undefined || val === null ? `` : val).replace(/\u0000/g, ``);
+  if (/^[=+\-@\t\r\n]/.test(s) || /^\s+[=+\-@]/.test(s)) s = `'` + s;
+  s = s.replace(/[\r\n]+/g, ` `).replace(/"/g, `""`);
+  return `"${s}"`;
+}
+function exportSheetsCsv() {
+  if (!isAdminUnlocked) return;
+  playClickSound();
+  const rows = persistedState.sheetsRows || [];
+  const header = `Time_Stamp,Q1,Q2,Q3,Q4,Q5,Q6,Score,Total,Accuracy`;
+  const lines = rows.map(function(raw) {
+    const r = sanitizeLoggedRow(raw) || {};
+    const safeScore = Number.isFinite(Number(r.Score)) ? Number(r.Score) : 0;
+    const safeTotal = Number.isFinite(Number(r.Total)) ? Number(r.Total) : 6;
+    return [
+      escapeCsvCell(r.Time_Stamp),
+      escapeCsvCell(r.Q1),
+      escapeCsvCell(r.Q2),
+      escapeCsvCell(r.Q3),
+      escapeCsvCell(r.Q4),
+      escapeCsvCell(r.Q5),
+      escapeCsvCell(r.Q6),
+      safeScore,
+      safeTotal,
+      escapeCsvCell(r.Accuracy)
+    ].join(`,`);
+  });
+  const csvContent = [header].concat(lines).join(`\n`);
+  const noteEl = document.getElementById(`admin-status-note`);
+  if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+    window.notebookAppApi.triggerFileDownload({
+      content: csvContent,
+      contentType: `text/csv`,
+      encoding: `UTF-8`,
+      filename: `find-out-the-more-healthy-drink-records.csv`
+    });
+    if (noteEl) noteEl.textContent = `Exported ${rows.length} row${rows.length === 1 ? '' : 's'} to CSV.`;
+  } else {
+    try {
+      const blob = new Blob([csvContent], { type: `text/csv;charset=utf-8;` });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement(`a`);
+      link.href = url;
+      link.download = `find-out-the-more-healthy-drink-records.csv`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      if (noteEl) noteEl.textContent = `Exported ${rows.length} row${rows.length === 1 ? '' : 's'} to CSV.`;
+    } catch (e) {
+      if (noteEl) noteEl.textContent = `CSV prepared (${rows.length} rows).`;
+    }
+  }
+}
+function renderAdminTable() {
+  const tbody = document.getElementById(`admin-table-body`);
+  const noteEl = document.getElementById(`admin-status-note`);
+  if (!isAdminUnlocked) {
+    if (tbody) tbody.textContent = ``;
+    return;
+  }
+  const rows = persistedState.sheetsRows || [];
+  if (noteEl) noteEl.textContent = `${rows.length} row${rows.length === 1 ? '' : 's'} logged.`;
+  if (!tbody) return;
+  tbody.textContent = ``;
+  if (rows.length === 0) {
+    const emptyTr = document.createElement(`tr`);
+    const emptyTd = document.createElement(`td`);
+    emptyTd.colSpan = 10;
+    emptyTd.textContent = `No quiz submissions logged yet. Finish a game to log a row.`;
+    emptyTr.appendChild(emptyTd);
+    tbody.appendChild(emptyTr);
+    return;
+  }
+  rows.slice().reverse().forEach(function(raw) {
+    const r = sanitizeLoggedRow(raw);
+    if (!r) return;
+    const tr = document.createElement(`tr`);
+    [r.Time_Stamp, r.Q1, r.Q2, r.Q3, r.Q4, r.Q5, r.Q6, String(r.Score), String(r.Total), r.Accuracy].forEach(function(cellText) {
+      const td = document.createElement(`td`);
+      td.textContent = cellText;
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
+}
+function openAdminModal() {
+  isAdminUnlocked = false;
+  const clearBtn = document.getElementById(`admin-clear-btn`);
+  if (clearBtn) {
+    clearBtn.dataset.armed = `false`;
+    clearBtn.textContent = `Clear Logs`;
+  }
+  setAdminMsg(`admin-url-msg`, ``, ``);
+  setAdminMsg(`admin-pin-change-msg`, ``, ``);
+  const pinInput = document.getElementById(`admin-pin-input`);
+  const confirmInput = document.getElementById(`admin-pin-confirm-input`);
+  if (pinInput) pinInput.value = ``;
+  if (confirmInput) confirmInput.value = ``;
+  refreshAdminLockGate();
+  const backdrop = document.getElementById(`admin-modal-backdrop`);
+  if (backdrop) backdrop.classList.add(`is-open`);
+  if (pinInput && !pinInput.disabled) pinInput.focus();
+}
+function closeAdminModal() {
+  isAdminUnlocked = false;
+  stopLockoutCountdown();
+  const tbody = document.getElementById(`admin-table-body`);
+  if (tbody) tbody.textContent = ``;
+  const pinInput = document.getElementById(`admin-pin-input`);
+  if (pinInput) pinInput.value = ``;
+  const confirmInput = document.getElementById(`admin-pin-confirm-input`);
+  if (confirmInput) confirmInput.value = ``;
+  const backdrop = document.getElementById(`admin-modal-backdrop`);
+  if (backdrop) backdrop.classList.remove(`is-open`);
+}
+async function clearAdminLogs(btn) {
+  if (!isAdminUnlocked || !btn) return;
+  if (btn.dataset.armed !== `true`) {
+    btn.dataset.armed = `true`;
+    btn.textContent = `Click again to clear`;
+    return;
+  }
+  btn.dataset.armed = `false`;
+  btn.textContent = `Clear Logs`;
+  persistedState.sheetsRows = [];
+  await saveAppStateSafe();
+  renderAdminTable();
+}
+document.addEventListener(`keydown`, function(e) {
+  if (e.altKey && e.shiftKey && (e.key === `A` || e.key === `a`)) {
+    e.preventDefault();
+    openAdminModal();
+  }
+});
+async function saveAppStateSafe() {
+  try {
+    if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+      await window.notebookAppApi.setAppState(persistedState);
+    }
+  } catch (e) { /* safe fallback */ }
+}
+async function initApp() {
+  try {
+    if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+      const loaded = await window.notebookAppApi.getAppState();
+      if (loaded && typeof loaded === `object`) {
+        const rawRows = Array.isArray(loaded.sheetsRows) ? loaded.sheetsRows : [];
+        const cleanRows = [];
+        rawRows.slice(-100).forEach(function(item) {
+          const sanitized = sanitizeLoggedRow(item);
+          if (sanitized) cleanRows.push(sanitized);
+        });
+        persistedState = {
+          bestScore: typeof loaded.bestScore === `number` ? loaded.bestScore : 0,
+          totalRuns: typeof loaded.totalRuns === `number` ? loaded.totalRuns : 0,
+          webAppUrl: typeof loaded.webAppUrl === `string` ? loaded.webAppUrl : ``,
+          sheetsRows: cleanRows,
+          adminPinSalt: typeof loaded.adminPinSalt === `string` ? loaded.adminPinSalt : ``,
+          adminPinHash: typeof loaded.adminPinHash === `string` ? loaded.adminPinHash : ``,
+          pinFailedAttempts: typeof loaded.pinFailedAttempts === `number` ? loaded.pinFailedAttempts : 0,
+          pinLockoutUntil: typeof loaded.pinLockoutUntil === `number` ? loaded.pinLockoutUntil : 0
+        };
+      }
+    }
+  } catch (e) { /* safe fallback */ }
+  applyLanguageToDom();
+  try {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get(`admin`) === `1`) openAdminModal();
+  } catch (e) { /* safe fallback */ }
+  try {
+    if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+      window.notebookAppApi.notifyAppReady();
+    }
+  } catch (e) { /* safe fallback */ }
+}
+initApp();
+</script>
+</body>
+</html>
